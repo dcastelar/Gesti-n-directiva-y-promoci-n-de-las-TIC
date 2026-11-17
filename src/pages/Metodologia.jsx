@@ -116,22 +116,22 @@ export default function Metodologia() {
             </div>
 
             <div className="rounded-xl bg-slate-950 border border-slate-800 p-5">
-              <p className="text-4xl font-black text-violet-300">3</p>
+              <p className="text-4xl font-black text-violet-300">15</p>
               <p className="text-xs uppercase tracking-wider text-slate-500 mt-1">
                 Docentes
               </p>
               <p className="text-sm text-slate-400 mt-3">
-                Un docente por cada ciclo.
+                Docentes de los distintos ciclos encuestados, sobre una planta de 62.
               </p>
             </div>
 
             <div className="rounded-xl bg-slate-950 border border-slate-800 p-5">
-              <p className="text-4xl font-black text-emerald-300">1</p>
+              <p className="text-4xl font-black text-emerald-300">3</p>
               <p className="text-xs uppercase tracking-wider text-slate-500 mt-1">
-                Personal administrativo
+                Con funciones administrativas
               </p>
               <p className="text-sm text-slate-400 mt-3">
-                Vinculado al soporte y gestión operativa de las TIC.
+                Docentes incluidos entre los 15 que cumplen funciones administrativas y aportan esa perspectiva.
               </p>
             </div>
 

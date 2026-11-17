@@ -1,14 +1,230 @@
 [
   {
-    "autor": "Fullan",
+    "autor": "Kaplan (2015)",
     "anio": "2015",
-    "concepto": "Liderazgo pedagógico",
-    "descripcion": "La gestión contextualiza la incorporación de TIC considerando sostenibilidad y contexto."
+    "concepto": "Incorporación de las TIC",
+    "descripcion": "Kaplan (2015), quien sostiene que la gestión debe reconocer la diversidad de subjetividades que atraviesan la cultura escolar y promover la escucha, el cuidado y la alteridad como ejes de su conducción."
   },
   {
-    "autor": "Blejmar",
+    "autor": "Ronald Heifetz",
+    "anio": null,
+    "concepto": "Liderazgo pedagógico",
+    "descripcion": "Ronald Heifetz, quien distingue las respuestas técnicas de aquellos desafíos complejos que no admiten soluciones predefinida"
+  },
+  {
+    "autor": "Bolívar (2012)",
+    "anio": "2012",
+    "concepto": "Decisiones situadas",
+    "descripcion": "Bolívar (2012), la toma de decisiones en contextos educativos debe orientarse a crear condiciones para la mejora continua, priorizando la participación y la sostenibilidad, articulando los recursos humanos, materiales y simbólicos disponibles"
+  },
+  {
+    "autor": "Area Moreira (2021)",
+    "anio": "2021",
+    "concepto": "Promoción de las TIC como eje",
+    "descripcion": "Area Moreira (2021) señala que las tecnologías solo producen transformaciones cuando se insertan en un proyecto institucional que las resignifica didácticamente, evitando usos fragmentados o meramente instrumentales. En la misma línea, Maggio (2021) sostiene que las prácticas innovadoras con tecnologías amplían las formas de enseñar y aprender cuando se apoyan en preguntas didácticas genuinas y no en la simple incorporación de dispositivos"
+  },
+  {
+    "autor": "Maggio (2021)",
+    "anio": "2021",
+    "concepto": "Promoción de las TIC como eje",
+    "descripcion": "Area Moreira (2021) señala que las tecnologías solo producen transformaciones cuando se insertan en un proyecto institucional que las resignifica didácticamente, evitando usos fragmentados o meramente instrumentales. En la misma línea, Maggio (2021) sostiene que las prácticas innovadoras con tecnologías amplían las formas de enseñar y aprender cuando se apoyan en preguntas didácticas genuinas y no en la simple incorporación de dispositivos"
+  },
+  {
+    "autor": "Lion (2017)",
+    "anio": "2017",
+    "concepto": "Promoción de las TIC como eje",
+    "descripcion": "Lion (2017) advierte que, en contextos de desigualdad, la inclusión digital debe atender a criterios de justicia pedagógica, reconociendo la heterogeneidad de experiencias, saberes previos y accesos, y evitando modelos importados que no dialogan con la realidad escolar."
+  },
+  {
+    "autor": "Dolors Reig (2012)",
+    "anio": "2012",
+    "concepto": "Promoción de las TIC como eje",
+    "descripcion": "Dolors Reig (2012) denomina TAC (Tecnologías para el Aprendizaje y el Conocimiento) y TEP (Tecnologías para el Empoderamiento y la Participación) como herramientas al servicio de procesos pedagógicos significativos y socialmente relevantes."
+  },
+  {
+    "autor": "Vaillant (2019)",
+    "anio": "2019",
+    "concepto": "Promoción de las TIC como eje",
+    "descripcion": "Vaillant (2019) destaca que el desarrollo profesional no se construye desde la imposición, sino desde procesos colectivos que promueven la confianza, la empatía y la inteligencia emocional"
+  },
+  {
+    "autor": "Simbaña Marcatoma et al. (2025)",
+    "anio": "2025",
+    "concepto": "Construcción de una cultura institucional de acompañamiento y formación docente",
+    "descripcion": "Simbaña Marcatoma et al. (2025) señalan que la resistencia al cambio constituye uno de los principales obstáculos para la transformación digital de la gestión educativa, especialmente cuando las tecnologías son percibidas como imposiciones externas."
+  },
+  {
+    "autor": "Imbernón (2017)",
+    "anio": "2017",
+    "concepto": "Construcción de una cultura institucional de acompañamiento y formación docente",
+    "descripcion": "Imbernón (2017) define como aprendizaje colaborativo entre pares, donde la reflexión conjunta sobre la práctica fortalece los procesos de mejora continua"
+  },
+  {
+    "autor": "Hargreaves (2003)",
+    "anio": "2003",
+    "concepto": "Construcción de una cultura institucional de acompañamiento y formación docente",
+    "descripcion": "Hargreaves (2003), quien enfatiza que la mejora escolar depende de la creación de culturas de colaboración que rompan el aislamiento docente"
+  },
+  {
+    "autor": "Maggio (2012)",
+    "anio": "2012",
+    "concepto": "Construcción de una cultura institucional de acompañamiento y formación docente",
+    "descripcion": "Maggio (2012) define como una 'enseñanza poderosa', donde la tecnología se utiliza para crear conocimiento original y trascender la mera repetición de contenidos"
+  },
+  {
+    "autor": "Díaz Barriga (2006)",
+    "anio": "2006",
+    "concepto": "Integración pedagógica en la promoción de las TIC",
+    "descripcion": "Díaz Barriga (2006) sostiene que el aprendizaje situado permite que el conocimiento se construya en contextos reales, donde la tecnología actúa como un andamio para resolver problemas genuinos de la comunidad."
+  },
+  {
+    "autor": "Adell (2004)",
+    "anio": "2004",
+    "concepto": "Integración pedagógica en la promoción de las TIC",
+    "descripcion": "Adell (2004) sostiene que la integración tecnológica trasciende lo instrumental cuando las herramientas se convierten en soportes para la participación activa"
+  },
+  {
+    "autor": "Vivancos (2013)",
+    "anio": "2013",
+    "concepto": "Integración pedagógica en la promoción de las TIC",
+    "descripcion": "Vivancos (2013), el valor de las TIC no radica en una incorporación acrítica, sino en su capacidad para favorecer nuevas formas de representación y participación activa"
+  },
+  {
+    "autor": "Krichesky y Murillo (2018)",
+    "anio": "2018",
+    "concepto": "Integración pedagógica en la promoción de las TIC",
+    "descripcion": "Krichesky y Murillo (2018) definen como colaboración profesional docente, un proceso que trasciende el intercambio de materiales para centrarse en la indagación conjunta y la transformación de la enseñanza"
+  },
+  {
+    "autor": "Van Dijk (2016)",
+    "anio": "2016",
+    "concepto": "Gestión de recursos en contextos de escasez",
+    "descripcion": "Van Dijk (2016) advierte que la falta de infraestructura es una dificultad recurrente en los procesos de transformación digital, particularmente en instituciones públicas; sin embargo, también señala que las decisiones estratégicas de la gestión pueden mitigar estas limitaciones."
+  },
+  {
+    "autor": "Tenti Fanfani (2005)",
     "anio": "2005",
-    "concepto": "Gestión educativa",
-    "descripcion": "La gestión funciona como mediadora institucional."
+    "concepto": "Gestión de recursos en contextos de escasez",
+    "descripcion": "Tenti Fanfani (2005), al reconocer que los contextos de escasez pueden convertirse en escenarios de creatividad y compromiso colectivo, donde la comunidad educativa asume un rol activo en la búsqueda de soluciones"
+  },
+  {
+    "autor": "Sánchez Serrano (2020)",
+    "anio": "2020",
+    "concepto": "Gestión de recursos en contextos de escasez",
+    "descripcion": "Sánchez Serrano (2020) destaca que el uso de WhatsApp en la gestión educativa no constituye solo una solución técnica ante la emergencia, sino una estrategia de proximidad que permite reducir la brecha de comunicación y democratizar el flujo de información."
+  },
+  {
+    "autor": "Fanfani (2015)",
+    "anio": "2015",
+    "concepto": "Gestión de recursos en contextos de escasez",
+    "descripcion": ", Fanfani (2015) sostiene que la escuela actual debe trascender lo estrictamente pedagógico para constituirse en un nodo de servicios y derechos, donde la tecnología actúa como un soporte fundamental para"
+  },
+  {
+    "autor": "Krichesky (2015)",
+    "anio": "2015",
+    "concepto": "Gestión de recursos en contextos de escasez",
+    "descripcion": "Krichesky (2015), la capacidad de una institución para redefinir sus prácticas organizacionales con recursos limitados es un indicador de mejora escolar"
+  },
+  {
+    "autor": "Castells (2006)",
+    "anio": "2006",
+    "concepto": "Uso de las TIC hacia la gestión institucional",
+    "descripcion": "Castells (2006) y Van Dijk (2016) sostienen que las tecnologías son entramados que configuran nuevas formas de organización."
+  },
+  {
+    "autor": "Reig (2012)",
+    "anio": "2012",
+    "concepto": "Uso de las TIC hacia la gestión institucional",
+    "descripcion": "Reig (2012), estas herramientas potencian la autonomía y la construcción colectiva de conocimiento, democratizando el acceso a capacidades de gestión que tradicionalmente estaban fuera del alcance de escuelas con escasos recursos."
+  },
+  {
+    "autor": "Area (2012)",
+    "anio": "2012",
+    "concepto": "Uso de las TIC hacia la gestión institucional",
+    "descripcion": "Area (2012), donde la tecnología se hibrida con lo analógico para transformar el entorno"
+  },
+  {
+    "autor": "Coll y Monereo (2008)",
+    "anio": "2008",
+    "concepto": "Uso de las TIC hacia la gestión institucional",
+    "descripcion": "Coll y Monereo (2008) sugieren que el valor real de la tecnología emerge de la capacidad de la conducción para resignificarla como mediadora de aprendizajes activos."
+  },
+  {
+    "autor": "Manuel Castells (2001)",
+    "anio": "2001",
+    "concepto": "Falta de recursos tecnológicos",
+    "descripcion": "Manuel Castells (2001) describe como la lógica de la sociedad red, donde el acceso no es binario (tener o no tener), sino que se define por la calidad y la continuidad de la conexión"
+  },
+  {
+    "autor": "Cabero Almenara (2004)",
+    "anio": "2004",
+    "concepto": "Falta de recursos tecnológicos",
+    "descripcion": "Cabero Almenara (2004), se advierte aquí la \"brecha digital de primer orden\", referida al acceso físico y tecnológico"
+  },
+  {
+    "autor": "Burbules (2012)",
+    "anio": "2012",
+    "concepto": "Falta de recursos tecnológicos",
+    "descripcion": "Burbules (2012) denomina el \"aprendizaje ubicuo\", aquel que debería suceder en cualquier momento y lugar de la escuela."
+  },
+  {
+    "autor": "Dussel (2018)",
+    "anio": "2018",
+    "concepto": "Falta de recursos tecnológicos",
+    "descripcion": "Dussel (2018) identifica como una tensión entre las nuevas alfabetizaciones y las estructuras escolares tradicionales que aún no logran garantizar el soporte material necesario para la innovación."
+  },
+  {
+    "autor": "Litwin (2005)",
+    "anio": "2005",
+    "concepto": "Falta de recursos tecnológicos",
+    "descripcion": "Litwin (2005), la mera incorporación de recursos tecnológicos no garantiza, por sí misma, procesos de innovación pedagógica; no obstante, en el contexto analizado, su ausencia o disponibilidad intermitente condiciona significativamente las posibilidades de diseñar propuestas didácticas que integren de manera sustantiva los recursos digitales"
+  },
+  {
+    "autor": "Fullan (2015)",
+    "anio": "2015",
+    "concepto": "Falta de recursos tecnológicos",
+    "descripcion": "El cambio educativo no puede entenderse como la simple incorporación de nuevas políticas, programas o tecnologías; supone un proceso más profundo de reculturización, en el cual los docentes revisan sus creencias, sus supuestos y sus formas habituales de trabajo. La transformación real ocurre cuando se modifican las relaciones profesionales y se construyen nuevas maneras de colaborar, reflexionar y actuar en la práctica cotidiana (Fullan, 2015, p. 44)."
+  },
+  {
+    "autor": "Cuban (2001)",
+    "anio": "2001",
+    "concepto": "Falta de recursos tecnológicos",
+    "descripcion": "yack y Cuban (2001) denominan la \"gramática escolar\": ese conjunto de reglas y prácticas arraigadas que suelen resistir las reformas externas. Senge (1990), una organización que aprende es aquella que expande continuamente su capacidad para crear su futuro"
+  },
+  {
+    "autor": "Senge (1990)",
+    "anio": "1990",
+    "concepto": "Falta de recursos tecnológicos",
+    "descripcion": "yack y Cuban (2001) denominan la \"gramática escolar\": ese conjunto de reglas y prácticas arraigadas que suelen resistir las reformas externas. Senge (1990), una organización que aprende es aquella que expande continuamente su capacidad para crear su futuro"
+  },
+  {
+    "autor": "Jordi Adell (2011)",
+    "anio": "2011",
+    "concepto": "Oportunidades de innovación",
+    "descripcion": "Jordi Adell (2011) denomina \"didáctica de las TIC\": construcciones reflexivas que se configuran frente a los desafíos previamente identificados"
+  },
+  {
+    "autor": "Robinson (2011)",
+    "anio": "2011",
+    "concepto": "Oportunidades de innovación",
+    "descripcion": "Robinson (2011), que articula el acompañamiento pedagógico con la planificación estratégica. Bajo esta mirada, el director no es solo un administrador de recursos, sino un promotor de condiciones para que la innovación sea sostenible"
+  },
+  {
+    "autor": "Inés Dussel (2018)",
+    "anio": "2018",
+    "concepto": "Oportunidades de innovación",
+    "descripcion": "Inés Dussel (2018) identifica como el \"uso cosmético\" o meramente instrumental de las tecnologías"
+  },
+  {
+    "autor": "Perkins (2010)",
+    "anio": "2010",
+    "concepto": "Oportunidades de innovación",
+    "descripcion": "Perkins (2010) en su teoría del \"aprendizaje pleno\", la verdadera oportunidad de mejora ocurre cuando la gestión logra que la comunidad educativa \"juegue el juego completo\", integrando la técnica, la reflexión y la colaboración para llevar la visión institucional a feliz término"
+  },
+  {
+    "autor": "Murillo (2007)",
+    "anio": "2007",
+    "concepto": "Oportunidades de innovación",
+    "descripcion": "Murillo (2007) sostiene que el liderazgo pedagógico no se limita a la administración de recursos, sino que implica orientar culturalmente a la institución hacia metas comunes, construyendo sentidos y promoviendo acuerdos progresivos"
   }
 ]

@@ -12,35 +12,42 @@
   },
   {
     "id": 2,
-    "titulo": "Rol de la gestión directiva en la promoción de las TIC",
+    "titulo": "Rol de la gestión directiva en la incorporación de las TIC",
     "descripcion": "El papel de la gestión directiva en la orientación, promoción y construcción de condiciones institucionales para el uso pedagógico de las TIC.",
     "color": "violet",
     "subcategorias": [
-      "Liderazgo directivo",
-      "Decisiones situadas de la gestión directiva",
-      "Promoción de las TIC"
-    ]
+      "Incorporación de las TIC",
+      "Liderazgo pedagógico",
+      "Decisiones situadas",
+      "Promoción de las TIC como eje"
+    ],
+    "objetivo": "Objetivo general",
+    "capitulo": 2
   },
   {
     "id": 3,
-    "titulo": "Estrategias de la gestión directiva para la incorporación de las TIC",
+    "titulo": "Estrategias de la gestión directiva para promover las TIC",
     "descripcion": "Estrategias y acciones desarrolladas por la gestión directiva para favorecer la incorporación y el uso de las TIC en la institución.",
     "color": "emerald",
     "subcategorias": [
-      "Estrategias de gestión",
-      "Acompañamiento docente",
-      "Uso de recursos disponibles"
-    ]
+      "Construcción de una cultura institucional de acompañamiento y formación docente",
+      "Integración pedagógica en la promoción de las TIC",
+      "Gestión de recursos en contextos de escasez",
+      "Uso de las TIC hacia la gestión institucional"
+    ],
+    "objetivo": "Objetivo específico 1",
+    "capitulo": 3
   },
   {
     "id": 4,
-    "titulo": "Desafíos y oportunidades de la gestión directiva en la integración de las TIC",
+    "titulo": "Desafíos y oportunidades de la gestión en la integración de las TIC",
     "descripcion": "Dificultades, posibilidades y respuestas institucionales que surgen frente a la integración de las TIC en un contexto de recursos limitados.",
     "color": "cyan",
     "subcategorias": [
-      "Desafíos tecnológicos",
-      "Limitaciones de recursos",
-      "Oportunidades y resiliencia"
-    ]
+      "Falta de recursos tecnológicos",
+      "Oportunidades de innovación"
+    ],
+    "objetivo": "Objetivos específicos 2 y 3",
+    "capitulo": 4
   }
 ]

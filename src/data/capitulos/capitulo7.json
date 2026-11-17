@@ -1,308 +1,253 @@
 {
   "id": "capitulo-7",
   "numero": "Anexos",
-  "titulo": "Anexo 1: Base de Datos — Encuestas y Entrevistas",
-  "descripcion": "Matriz de triangulación empírica del personal de conducción y el cuerpo docente de la Escuela Primaria N.° 4774.",
-  "registros": [
+  "titulo": "Anexo 1: Base de Datos — Entrevistas y Encuestas",
+  "descripcion": "Matriz de análisis que vincula cada categoría y subcategoría con su definición teórica, los extractos de las entrevistas a la directora y a la vicedirectora, los resultados de la encuesta a docentes y la interpretación preliminar. Corresponde al anexo «Base de Datos Entrevistas / Encuestas» del informe final.",
+  "categorias_bd": [
     {
       "categoria": "Rol de la gestión directiva",
-      "subcategoria": "Liderazgo pedagógico • ¿Qué aspectos del contexto escolar se consideran en la toma de decisiones sobre TIC?",
-      "definicion_teorica": "La gestión contextualiza la incorporación de TIC evaluando viabilidad, sostenibilidad y condiciones sociales; el liderazgo pedagógico limita el tecnocentrismo (Fullan, 2015; Blejmar, 2005; Pozner, 2012).",
-      "extracto_directora": "“Lo primero que tenemos en cuenta siempre es el contexto social… no podemos planificar el uso de recursos digitales pensando que todos los chicos o las familias van a tener acceso\"",
-      "codigo_dire": "ROLDIRE1",
-      "fuente_dire": "(Entrevista a Directora, párr. 6).",
-      "extracto_vicedirectora": "“La escuela cumple una función social importante… cuando hay que tomar decisiones e incorporar recursos tecnológicos… estamos atravesados por el contexto”",
-      "codigo_vice": "ROLVICE1",
-      "fuente_vice": "(Entrevista a Vicedirectora, párr. 5)",
-      "extracto_docente": "Encuesta : 40% “a veces” toma en cuenta el contexto; 33,3% “casi siempre”",
-      "codigo_doc": "ROLDOCE1",
-      "fuente_doc": "(Encuesta a docentes, ítems 3)",
-      "interpretacion_preliminar": "Se evidencia un liderazgo pedagógico que evalúa el contexto, promoviendo decisiones ajustadas a la realidad de la escuela."
-    },
-    {
-      "categoria": "Rol de la gestión directiva",
-      "subcategoria": "Liderazgo pedagógico • ¿Qué aspectos del contexto escolar se consideran en la toma de decisiones sobre TIC?",
-      "definicion_teorica": "La gestión contextualiza la incorporación de TIC evaluando viabilidad, sostenibilidad y condiciones sociales; el liderazgo pedagógico limita el tecnocentrismo (Fullan, 2015; Blejmar, 2005; Pozner, 2012).",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "–",
-      "codigo_vice": "",
-      "fuente_vice": "",
-      "extracto_docente": "46.7% del personal docente manifestó que la escuela cuentan con pocos recursos tecnológicos",
-      "codigo_doc": "ROLDOCE2",
-      "fuente_doc": "(Encuesta a docentes, ítems 4)",
-      "interpretacion_preliminar": ""
-    },
-    {
-      "categoria": "Rol de la gestión directiva",
-      "subcategoria": "Toma de decisiones",
-      "definicion_teorica": "La gestión estratégica implica seleccionar proyectos sostenibles y contextualizados (Pozner, 2012; Blejmar, 2005).",
-      "extracto_directora": "“Tratamos de que los proyectos sean posibles de sostener… que no dependan de algo externo, sino que podamos mantenerlo con lo que tenemos”",
-      "codigo_dire": "ROLDIRE2",
-      "fuente_dire": "(Entrevista a Directora, párr. 9)",
-      "extracto_vicedirectora": "“Priorizamos lo que podemos hacer con los recursos reales… Si el proyecto requiere mucha conectividad o dispositivos que no hay, buscamos adaptarlo”",
-      "codigo_vice": "ROLVICE2",
-      "fuente_vice": "(Entrevista a Vicedirectora, párr. 8)",
-      "extracto_docente": "Encuesta: 53 % considera que los proyectos con TIC se eligen según la viabilidad y recursos disponibles",
-      "codigo_doc": "ROLDOCE3",
-      "fuente_doc": "(Encuesta a docentes, ítems 6)",
-      "interpretacion_preliminar": "La selección de proyectos muestra planificación estratégica, considering recursos y sostenibilidad."
-    },
-    {
-      "categoria": "Rol de la gestión directiva",
-      "subcategoria": "Coordinación institucional",
-      "definicion_teorica": "La gestión actúa como mediadora entre políticas y práctica docente (Blejmar, 2005).",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "–",
-      "codigo_vice": "",
-      "fuente_vice": "",
-      "extracto_docente": "Encuesta: 80% manifestó que la dirección coordina acciones para integrar las TIC en las aulas",
-      "codigo_doc": "ROLDOCE4",
-      "fuente_doc": "(Encuesta a docentes, ítems 8)",
-      "interpretacion_preliminar": "La gestión coordina esfuerzos institucionales y asegura coherencia entre políticas y prácticas pedagógicas."
-    },
-    {
-      "categoria": "Rol de la gestión directiva",
-      "subcategoria": "Empatía y acompañamiento • ¿Cómo acompaña la gestión a docentes con resistencia tecnológica?",
-      "definicion_teorica": "Liderazgo transformacional basado en empatía y andamiaje profesional; formación situada y pares pedagógicos facilitan apropiación (Murillo, 2007).",
-      "extracto_directora": "\"Dirección acompaña paso a paso y mediante pares pedagógicos informales\"",
-      "codigo_dire": "ROLDIRE3",
-      "fuente_dire": "(Entrevista a Directora, párr. 14)",
-      "extracto_vicedirectora": "“A los docentes que se resisten… los acompañamos de manera empática… preferimos hacerlo de forma amable y guiada”",
-      "codigo_vice": "ROLVICE3",
-      "fuente_vice": "(Entrevista a Vicedirectora, párr. 11)",
-      "extracto_docente": "Encuesta: 86,7% valora la oferta formativa como “aceptable/suficiente”; persisten resistencias y heterogeneidad",
-      "codigo_doc": "ROLDOCE5",
-      "fuente_doc": "(Encuesta a docentes, ítems 9)",
-      "interpretacion_preliminar": "La gestión acompaña empáticamente, respetando ritmos individuales y promoviendo la apropiación progresiva de TIC."
+      "subcategorias": [
+        {
+          "subcategoria": "Incorporación de las TIC",
+          "definicion_teorica": [
+            "Kaplan (2015), quien sostiene que la gestión debe reconocer la diversidad de subjetividades que atraviesan la cultura escolar y promover la escucha, el cuidado y la alteridad como ejes de su conducción."
+          ],
+          "directora": [],
+          "vicedirectora": [
+            "“Lo primero que tenemos en cuenta siempre es el contexto social… no podemos planificar el uso de recursos digitales pensando que todos los chicos o las familias van a tener acceso\". (Entrevista vicedirectora, párr. 6)."
+          ],
+          "docentes": [],
+          "interpretacion": [
+            "la autoridad educativa de la institución requiere de respuestas empáticas, flexibles y creativas. Esta afirmación refleja una gestión que comprende las condiciones reales de la comunidad y asume el cambio como un proceso acompañado"
+          ]
+        },
+        {
+          "subcategoria": "Liderazgo Pedagógico",
+          "definicion_teorica": [
+            "Ronald Heifetz, quien distingue las respuestas técnicas de aquellos desafíos complejos que no admiten soluciones predefinida"
+          ],
+          "directora": [],
+          "vicedirectora": [
+            "La escuela cumple una función social importante; cuando hay que tomar decisiones e incorporar recursos tecnológicos, siempre pensamos en la realidad de las familias y los estudiantes; estamos atravesados por el contexto, y eso marca cómo acompañamos a los docentes”. (Entrevista a vicedirectora, párr. 8)"
+          ],
+          "docentes": [
+            "El 40 % de los encuestados indicó que la gestión a veces tiene en cuenta el contexto escolar al tomar decisiones sobre TIC, mientras que un 33,3 % señaló que esto ocurre casi siempre (Encuesta a docentes, ítem 3)"
+          ],
+          "interpretacion": [
+            "las TIC no se perciben como imposiciones arbitrarias, sino como acuerdos institucionales que consideran de manera realista los recursos disponibles y las capacidades del equipo."
+          ]
+        },
+        {
+          "subcategoria": "Decisiones situadas",
+          "definicion_teorica": [
+            "Bolívar (2012), la toma de decisiones en contextos educativos debe orientarse a crear condiciones para la mejora continua, priorizando la participación y la sostenibilidad, articulando los recursos humanos, materiales y simbólicos disponibles"
+          ],
+          "directora": [
+            "Tratamos siempre de que los proyectos sean posibles de sostener en el tiempo, que no dependan de factores externos o recursos que no podamos garantizar; buscamos que puedan mantenerse con lo que tenemos en la escuela y con el compromiso del equipo docente. (Entrevista a directora, párr. 9)."
+          ],
+          "vicedirectora": [
+            "Priorizamos siempre lo que podemos hacer con los recursos reales de la escuela. Si un proyecto requiere demasiada conectividad o dispositivos que no tenemos, buscamos adaptarlo para que funcione con lo disponible, garantizando que todos puedan participar y aprovecharlo. (Entrevista a vicedirectora, párr. 12)."
+          ],
+          "docentes": [
+            "El 53 % de los docentes considera que los proyectos con TIC se eligen según la viabilidad y los recursos disponibles (Encuesta a docentes, ítem 6)."
+          ],
+          "interpretacion": [
+            "se evidencia una gestión que pone de manifiesto un rol de liderazgo que planifica de manera situada, evitando el tecnocentrismo y fortaleciendo la autonomía del colectivo docente"
+          ]
+        },
+        {
+          "subcategoria": "Promoción de las TIC como eje",
+          "definicion_teorica": [
+            "Area Moreira (2021) señala que las tecnologías solo producen transformaciones cuando se insertan en un proyecto institucional que las resignifica didácticamente, evitando usos fragmentados o meramente instrumentales. En la misma línea, Maggio (2021) sostiene que las prácticas innovadoras con tecnologías amplían las formas de enseñar y aprender cuando se apoyan en preguntas didácticas genuinas y no en la simple incorporación de dispositivos",
+            "Lion (2017) advierte que, en contextos de desigualdad, la inclusión digital debe atender a criterios de justicia pedagógica, reconociendo la heterogeneidad de experiencias, saberes previos y accesos, y evitando modelos importados que no dialogan con la realidad escolar.",
+            "Dolors Reig (2012) denomina TAC (Tecnologías para el Aprendizaje y el Conocimiento) y TEP (Tecnologías para el Empoderamiento y la Participación) como herramientas al servicio de procesos pedagógicos significativos y socialmente relevantes.",
+            "Vaillant (2019) destaca que el desarrollo profesional no se construye desde la imposición, sino desde procesos colectivos que promueven la confianza, la empatía y la inteligencia emocional"
+          ],
+          "directora": [],
+          "vicedirectora": [
+            "Este criterio de selección situada se refleja en las decisiones del equipo de conducción al descartar proyectos que exijan alta conectividad, priorizando en su lugar el trabajo con recursos ya disponibles en la escuela (entrevista a vicedirectora, párr.16)"
+          ],
+          "docentes": [
+            "El 65.0 % del cuerpo docente manifiesta la necesidad de contar con mayores espacios de formación y acompañamiento para integrar las TIC a los procesos de enseñanza (Encuesta a docentes, ítem 15)."
+          ],
+          "interpretacion": [
+            "La gestión directiva asume una función de curaduría pedagógica, seleccionando, priorizando y jerarquizando los usos posibles de las TIC en función de las trayectorias reales de los estudiantes y de las condiciones concretas de la institu"
+          ]
+        }
+      ]
     },
     {
       "categoria": "Estrategias de incorporación",
-      "subcategoria": "Capacitaciones internas • ¿Cómo se comparte el aprendizaje entre docentes?",
-      "definicion_teorica": "Formación horizontal y aprendizaje colaborativo entre pares (Anijovich, 2010).",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "“Tratamos de compartir entre colegas lo que aprendemos en las capacitaciones, así todos aplicamos algo nuevo”",
-      "codigo_vice": "ESTVICE4",
-      "fuente_vice": "(Entrevista a Vicedirectora, párr. 16)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "Se promueve el aprendizaje colaborativo docente como estrategia de apropiación tecnológica."
+      "subcategorias": [
+        {
+          "subcategoria": "Construcción de una cultura institucional de acompañamiento y formación docente",
+          "definicion_teorica": [
+            "Simbaña Marcatoma et al. (2025) señalan que la resistencia al cambio constituye uno de los principales obstáculos para la transformación digital de la gestión educativa, especialmente cuando las tecnologías son percibidas como imposiciones externas.",
+            "Imbernón (2017) define como aprendizaje colaborativo entre pares, donde la reflexión conjunta sobre la práctica fortalece los procesos de mejora continua",
+            "Hargreaves (2003), quien enfatiza que la mejora escolar depende de la creación de culturas de colaboración que rompan el aislamiento docente",
+            "Maggio (2012) define como una 'enseñanza poderosa', donde la tecnología se utiliza para crear conocimiento original y trascender la mera repetición de contenidos"
+          ],
+          "directora": [
+            "Trabajamos con el área de Ciencias Naturales en un proyecto de reciclado en el que los alumnos investigaron sobre el cuidado ambiental, elaboraron afiches digitales y grabaron videos utilizando los celulares de sus familias, promoviendo la creatividad, la conciencia ecológica y el trabajo colaborativo. (Entrevista a directora, párr. 26)."
+          ],
+          "vicedirectora": [
+            "A veces organizamos talleres internos donde los propios docentes que tienen mayor manejo de las herramientas digitales comparten sus conocimientos con quienes recién comienzan, generando espacios de colaboración, aprendizaje colectivo y fortalecimiento del trabajo en equipo dentro de la escuela. (Entrevista a vicedirectora, párr. 24)",
+            "Esta forma de trabajo al referirse a una experiencia desarrollada en el primer ciclo, en la cual se pone en valor la producción de los estudiantes como eje del proceso de enseñanza y aprendizaje, y se resignifican los recursos tecnológicos disponibles dentro de la escuela a partir de usos pedagógicos contextualizados. (Entrevista a vicedirectora, párr. 28).",
+            "Los docentes de primer ciclo elaboraron una presentación en PowerPoint utilizando los dibujos realizados por los propios estudiantes; aprovecharon los recursos disponibles en la escuela y demostraron gran creatividad, transformando materiales sencillos en una experiencia significativa que integró arte, tecnología y expresión infantil (Entrevista a vicedirectora, párr. 32)"
+          ],
+          "docentes": [
+            "Al respecto, los resultados de las encuestas muestran que el personal valora estas jornadas como espacios significativos para la formación continua (Encuesta a docentes, ítem 11).",
+            "El 73 % valora las jornadas institucionales como espacios significativos de intercambio y formación (Encuesta a docentes, ítem 13).",
+            "El 66,7 % manifestó que las TIC facilitaron la motivación y el trabajo en grupo” (Encuesta a docentes, ítem 15)"
+          ],
+          "interpretacion": [
+            "El equipo de gestión fomenta la articulación pedagógica a través de proyectos interdisciplinarios que integran recursos tecnológicos y materiales concretos, entendidos no solo como herramientas didácticas, sino como mediadores que posibilitan nuevas formas de enseñanza y aprendizaje",
+            "Esta experiencia da cuenta de una concepción de las TIC como herramientas al servicio de la construcción de sentido y no como fines en sí mismas, integrándose a propuestas didácticas que articulan contenidos curriculares, expresión creativa y trabajo colaborativo."
+          ]
+        },
+        {
+          "subcategoria": "Integración pedagógica en la promoción de las TIC",
+          "definicion_teorica": [
+            "Díaz Barriga (2006) sostiene que el aprendizaje situado permite que el conocimiento se construya en contextos reales, donde la tecnología actúa como un andamio para resolver problemas genuinos de la comunidad.",
+            "Adell (2004) sostiene que la integración tecnológica trasciende lo instrumental cuando las herramientas se convierten en soportes para la participación activa",
+            "Vivancos (2013), el valor de las TIC no radica en una incorporación acrítica, sino en su capacidad para favorecer nuevas formas de representación y participación activa",
+            "Krichesky y Murillo (2018) definen como colaboración profesional docente, un proceso que trasciende el intercambio de materiales para centrarse en la indagación conjunta y la transformación de la enseñanza"
+          ],
+          "directora": [
+            "Siempre partimos de los saberes previos de cada docente; no imponemos el uso de las tecnologías, sino que invitamos a explorarlas de manera gradual, acompañando con paciencia, brindando ejemplos concretos y generando confianza para que cada uno avance a su ritmo. (Entrevista a Directora, párr. 28)"
+          ],
+          "vicedirectora": [
+            "Usamos el proyector para mostrar videos, presentaciones y otros materiales digitales que complementan las explicaciones, favorecen la comprensión de los contenidos y captan la atención de los estudiantes, convirtiéndose en un recurso valioso para dinamizar y enriquecer las clases cotidianas. (Entrevista a vicedirectora, párr. 32)",
+            "Tratamos de compartir entre colegas los aprendizajes obtenidos en las distintas capacitaciones, de modo que cada uno pueda incorporar nuevas herramientas, estrategias o enfoques en su práctica docente, fortaleciendo el trabajo colaborativo y promoviendo una actualización continua en el uso de las TIC dentro de la escuela. (Entrevista a vicedirectora, párr. 36)"
+          ],
+          "docentes": [
+            "El 66,7 % de los docentes considera que el uso de las TIC favorece la motivación y el trabajo colaborativo en el aula (Encuesta a docentes, 2025, ítem 18).",
+            "El 73 % de los docentes valoró las jornadas institucionales como instancias de intercambio, mientras que un 60 % manifestó la necesidad de mayor acompañamiento práctico (Encuesta a docentes, ítem 21)."
+          ],
+          "interpretacion": [
+            "Gestión institucional basada en la empatía y el aprendizaje compartido, donde el acompañamiento se convierte en un proceso de andamiaje profesional",
+            "La escuela se constituye como una comunidad que aprende y adapta recursos de manera situada. Incluso frente a las limitaciones materiales observadas, el equipo despliega una capacidad de adaptación creativa que permite sostener la continuidad pedagógica, transformando las carencias en oportunidades para la innovación colectiva"
+          ]
+        }
+      ]
     },
     {
-      "categoria": "Estrategias de incorporación",
-      "subcategoria": "Uso de recursos propios • ¿Cómo se resuelven limitaciones tecnológicas?",
-      "definicion_teorica": "Adaptación creativa frente a limitaciones tecnológicas (Becker; Castells, 2010).",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "“A veces usamos nuestros celulares o notebooks porque los equipos de la escuela son viejos”",
-      "codigo_vice": "ESTVICE5",
-      "fuente_vice": "(Entrevista a Vicedirectora, párr. 18)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "La falta de recursos impulsa alternativas individuales y compromiso docente."
+      "categoria": "Gestión estratégica de recursos tecnológicos en contextos de escasez",
+      "subcategorias": [
+        {
+          "subcategoria": "Contextos de Escasez",
+          "definicion_teorica": [
+            "Van Dijk (2016) advierte que la falta de infraestructura es una dificultad recurrente en los procesos de transformación digital, particularmente en instituciones públicas; sin embargo, también señala que las decisiones estratégicas de la gestión pueden mitigar estas limitaciones.",
+            "Vivancos (2013), para quien la innovación suele emerger de la necesidad y la cooperación. No obstante, este esfuerzo revela tensiones profundas.",
+            "Hargreaves (2003):",
+            "Cuando las demandas de innovación recaen de manera sostenida sobre el esfuerzo individual de los docentes, existe el riesgo de que la mejora educativa se apoye excesivamente en el compromiso personal, sin generar condiciones organizacionales que la sostengan en el tiempo (p. 52).",
+            "Desde el enfoque desarrollado por Imbernón:",
+            "La formación docente en la actualidad debe comprenderse como un proceso permanente, ya que los cambios sociales, culturales y tecnológicos obligan a repensar continuamente las competencias profesionales necesarias para enseñar en contextos inciertos y cambiantes. (Imbernón, 2017, p. 39).",
+            "Tenti Fanfani (2005), al reconocer que los contextos de escasez pueden convertirse en escenarios de creatividad y compromiso colectivo, donde la comunidad educativa asume un rol activo en la búsqueda de soluciones",
+            "Sánchez Serrano (2020) destaca que el uso de WhatsApp en la gestión educativa no constituye solo una solución técnica ante la emergencia, sino una estrategia de proximidad que permite reducir la brecha de comunicación y democratizar el flujo de información.",
+            ", Fanfani (2015) sostiene que la escuela actual debe trascender lo estrictamente pedagógico para constituirse en un nodo de servicios y derechos, donde la tecnología actúa como un soporte fundamental para",
+            "la inclusión ciudadana.",
+            "Krichesky (2015), la capacidad de una institución para redefinir sus prácticas organizacionales con recursos limitados es un indicador de mejora escolar"
+          ],
+          "directora": [
+            "Logramos adquirir un proyector gracias al aporte conjunto de la cooperadora escolar y del Fondo Escolar, un esfuerzo colectivo que refleja el compromiso de la comunidad educativa por mejorar los recursos tecnológicos disponibles y fortalecer las condiciones para la enseñanza con apoyo digital. (Entrevista a Directora, párr. 30)",
+            "La adquisición de parlantes potenciados y micrófonos, fundamentales para que las producciones audiovisuales y los podcasts realizados por los estudiantes puedan ser socializados en los actos escolares y jornadas comunitarias. (Entrevista a Directora, párr. 34)",
+            "Muchos docentes arman grupos de WhatsApp con las familias para poder comunicarse mejor, avisar sobre actividades, enviar materiales y acompañar a los chicos, porque sabemos que para muchos padres es el único medio que tienen para estar en contacto con la escuela. (Entrevista a directora, párr.38)"
+          ],
+          "vicedirectora": [
+            "A veces recurrimos a nuestros propios celulares o notebooks para poder trabajar, ya que los equipos disponibles en la escuela son antiguos y presentan limitaciones; de esta manera, buscamos garantizar la continuidad de las actividades y aprovechar los recursos personales disponibles. (Entrevista a vicedirectora, párr. 40)",
+            "Que algunos docentes han sido víctimas de robos de sus pertenencias tecnológicas mientras aguardaban el transporte público, así como de episodios de vandalización y daños en vehículos particulares utilizados para el traslado hacia la institución, lo que ha derivado en la pérdida de dispositivos fundamentales para el desarrollo de las actividades pedagógicas (Entrevista a vicedirectora, párr. 44).",
+            "La escuela también sufrió robos y destrozos; se llevaron materiales y rompieron equipamiento que usábamos para trabajar con los chicos, lo que nos obliga a reorganizar todo el tiempo y a volver a empezar con muy pocos recursos. (Entrevista a vicedirectora, párr. 48)",
+            "Sí usamos herramientas tecnológicas como la inteligencia artificial para redactar proyectos institucionales; por ejemplo, el de normas de convivencia. La inteligencia artificial ayudó a estructurar ideas, y luego adaptamos el contenido al contexto escolar. Actualmente, estamos actualizando el PEI con ese apoyo. (Entrevista a la vicedirectora, párr. 52)",
+            "Pudimos comprar dos equipos y hoy contamos con dos personas administrativas que imprimen libretas digitales y certificados de escolaridad, algo muy necesario para los pases estudiantiles, ayudas sociales y hasta para oportunidades laborales de las familias. (Entrevista a vicedirectora, párr. 54)"
+          ],
+          "docentes": [],
+          "interpretacion": [
+            "El uso de tecnologías digitales en contextos de escasez adquiere un sentido pedagógico y ético profundamente significativo, en tanto se orienta a ampliar los horizontes culturales, cognitivos y formativos de los estudiantes, especialmente de aquellos que no acceden a estos recursos fuera del ámbito escolar. Lejos de concebirse como un complemento accesorio, la mediación tecnológica se configura como una herramienta clave para la construcción de igualdad de oportunidades y para el ejercicio efectivo del derecho a la educación en contextos socialmente desiguales.",
+            "La institución no se limita a administrar la escasez, sino que despliega una estrategia de autogestión solidaria. Esta se traduce en una red de corresponsabilidad que incluye la reutilización de dispositivos, la tutoría entre pares y la articulación con la comunidad. Este enfoque permite disputar los sentidos estigmatizantes sobre el contexto social: la comunidad no se define por la vulnerabilidad, sino por su capacidad de organización colectiva. En esta trama, la escuela emerge como un nodo de resistencia donde actores externos e internos aportan recursos y tiempo, legitimando a la institución como un espacio de construcción de futuro"
+          ]
+        },
+        {
+          "subcategoria": "Uso de las TIC hacia la gestión institucional",
+          "definicion_teorica": [
+            "Castells (2006) y Van Dijk (2016) sostienen que las tecnologías son entramados que configuran nuevas formas de organización.",
+            "Reig (2012), estas herramientas potencian la autonomía y la construcción colectiva de conocimiento, democratizando el acceso a capacidades de gestión que tradicionalmente estaban fuera del alcance de escuelas con escasos recursos.",
+            "Area (2012), donde la tecnología se hibrida con lo analógico para transformar el entorno",
+            "Imbernón (2017), esta demanda confirma que la actualización permanente es la única garantía para que la innovación no sea un evento aislado, sino una capacidad instalada en el cuerpo docente.",
+            "Coll y Monereo (2008) sugieren que el valor real de la tecnología emerge de la capacidad de la conducción para resignificarla como mediadora de aprendizajes activos."
+          ],
+          "directora": [],
+          "vicedirectora": [
+            "También consideramos como TIC todo lo relacionado con lo tecnológico manual o de construcción, ya que entendemos la tecnología en un sentido amplio, que incluye la creatividad, la resolución de problemas y el uso de herramientas concretas para desarrollar aprendizajes significativos en el aula. (Entrevista a vicedirectora, párr. 58)"
+          ],
+          "docentes": [
+            "Los resultados de la encuesta docente validan esta premisa, al indicar que el 70 % del personal reconoce que el equipo directivo gestiona activamente proyectos para adquirir tecnología (Encuesta a docentes, ítem 24).",
+            "Sin embargo, la consolidación de estas estrategias enfrenta desafíos estructurales: el 65 % de los docentes manifiesta la necesidad de mayor capacitación (Encuesta a docentes, ítem 27)."
+          ],
+          "interpretacion": [
+            "La gestión en contextos de escasez material pone en valor el andamiaje institucional.",
+            "Este proceso no está exento de tensiones; la convivencia de trayectorias heterogéneas genera resistencias y \"zonas de confort\" que desafían la marcha de la innovación. Esta complejidad invita a problematizar las condiciones en las que la dirección logra posicionarse como mediadora, abriendo paso a los interrogantes que guiarán el próximo capítulo sobre los desafíos y oportunidades de la integración tecnológica."
+          ]
+        }
+      ]
     },
     {
-      "categoria": "Estrategias de incorporación",
-      "subcategoria": "Apoyo institucional • ¿Qué proyectos gestiona la escuela para TIC?",
-      "definicion_teorica": "Curaduría institucional para gestión de recursos (Becker; Castells).",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "–",
-      "codigo_vice": "",
-      "fuente_vice": "",
-      "extracto_docente": "Encuesta: 70% indicó que el equipo directivo gestiona proyectos para adquirir equipamiento",
-      "codigo_doc": "ESTDOCE6",
-      "fuente_doc": "(Encuesta a docentes, ítems 11)",
-      "interpretacion_preliminar": "La gestión asegura disponibilidad tecnológica mediante apoyo institucional y proyectos."
-    },
-    {
-      "categoria": "Estrategias de incorporación",
-      "subcategoria": "Integración pedagógica • ¿Cómo se incorporan las TIC en el aula?",
-      "definicion_teorica": "Uso de TIC como mediadores del aprendizaje significativo (Dussel, 2018).",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "“Usamos el proyector para mostrar videos o presentaciones que acompañan la clase”",
-      "codigo_vice": "ESTVICE6",
-      "fuente_vice": "(Entrevista a Vicedirectora, párr. 20)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "Las TIC se integran pedagógicamente para potenciar la enseñanza y participación estudiantil."
-    },
-     {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Falta de recursos tecnológicos",
-      "definicion_teorica": "Limitaciones materiales y necesidad de autogestión (Tenti Fanfani, 2005; Fernández Sampieri, 2014).",
-      "extracto_directora": "“Logramos comprar un proyector con recursos de la cooperadora y del Fondo Escolar”",
-      "codigo_dire": "DESDIRE6",
-      "fuente_dire": "(Entrevista a Directora, párr. 18)",
-      "extracto_vicedirectora": "“No todos los docentes tienen la misma formación tecnológica, pero hay voluntad de aprender del equipo docente y aplicar e incorporar en las planificaciones y en la práctica pedagógica lo que se puede con los recursos que hay”",
-      "codigo_vice": "ESTVICE9",
-      "fuente_vice": "(Entrevista a Vicedirectora, párr. 32)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "La escasez de recursos promueve estrategias solidarias y de autogestión comunitaria."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Formación docente continua",
-      "definicion_teorica": "La actualización docente es condición para la innovación (Anijovich, 2010).",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "“Sí usamos herramientas tecnológicas como la inteligencia artificial para redactar proyectos institucionales, por ejemplo el de normas de convivencia. La IA ayudó a estructurar ideas, y luego adaptamos el contenido al contexto escolar. Actualmente estamos actualizando el PEI con ese apoyo.”",
-      "codigo_vice": "ESTVICE10",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 36)",
-      "extracto_docente": "Encuesta: 65% considera necesaria mayor capacitación en herramientas digitales",
-      "codigo_doc": "ESTDOCE9",
-      "fuente_doc": "(Encuesta a docentes, ítems 17)",
-      "interpretacion_preliminar": "La formación continua sostiene la integración tecnológica en el aula."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Oportunidades de innovación",
-      "definicion_teorica": "TIC como mediaciones culturales y creativas, evitando tecnocentrismo (Dussel, 2018).",
-      "extracto_directora": "“Tratamos de no imponer… primero escuchamos y explicamos la utilidad”",
-      "codigo_dire": "DESDIRE7",
-      "fuente_dire": "(Entrevista a la Directora, párr. 19)",
-      "extracto_vicedirectora": "“Consideramos como TIC lo tecnológico manual o de construcción… los chicos construyen, crean y experimentan”",
-      "codigo_vice": "DESVICE11",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 38)",
-      "extracto_docente": "40 % reconoce resistencias leves; 26 % fuertes",
-      "codigo_doc": "DESDOCE10",
-      "fuente_doc": "(Encuesta a docentes, ítems 19)",
-      "interpretacion_preliminar": "Ampliación del concepto de TIC hacia recursos creativos y contextuales."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Estrategias ante contingencias",
-      "definicion_teorica": "Adaptación curricular y resiliencia ante cortes técnicos operativos.",
-      "extracto_directora": "“Cada obstáculo nos obliga a pensar otras estrategias… si no hay internet, usamos materiales impresos y luego compartimos fotos”",
-      "codigo_dire": "DESDIRE8",
-      "fuente_dire": "(Entrevista a la Directora, párr. 21)",
-      "extracto_vicedirectora": "–",
-      "codigo_vice": "",
-      "fuente_vice": "",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "La resiliencia directiva reconfigura la barrera técnica en alternativas didácticas offline."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Compromiso institucional",
-      "definicion_teorica": "Trabajo colectivo y cultura de apropiación tecnológica (Dussel, 2018).",
-      "extracto_directora": "“No siempre hay acceso a una conexión de Internet estable, lo que limita significativamente el uso de los recursos digitales en las aulas”",
-      "codigo_dire": "DESDIRE9",
-      "fuente_dire": "(Entrevista a la Directora, párr. 23)",
-      "extracto_vicedirectora": "“Siempre que hay una actividad digital, tratamos de que todos participen”",
-      "codigo_vice": "DESVICE12",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 40)",
-      "extracto_docente": "Encuesta: 56 % percibe que las dificultades se abordan “de manera colaborativa”",
-      "codigo_doc": "DESDOCE11",
-      "fuente_doc": "(Encuesta a docentes, ítems 21)",
-      "interpretacion_preliminar": "La gestión fomenta la participación colectiva, consolidando la apropiación de TIC."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Resistencias y cultura docente • ¿Cómo se abordan resistencias frente a TIC?",
-      "definicion_teorica": "La resistencia se entiende como protección identitaria; el liderazgo debe transformarla en diálogo y aprendizaje (Jackson, 2016; Fullan, 2015).",
-      "extracto_directora": "“Cada obstáculo nos obliga a pensar otras estrategias… si no hay internet, usamos materiales impresos y luego compartimos fotos”",
-      "codigo_dire": "DESDIRE10",
-      "fuente_dire": "(Entrevista a Directora, párr. 25)",
-      "extracto_vicedirectora": "“Hay docentes que se sienten inseguros… entonces trabajamos desde la empatía y la ayuda entre pares”",
-      "codigo_vice": "DESVICE13",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 42)",
-      "extracto_docente": "un 68 % expresó que la disponibilidad de recursos tecnológicos constituye un obstáculo frecuente para planificar actividades con TIC",
-      "codigo_doc": "DESDOCE12",
-      "fuente_doc": "(Encuesta a docentes, ítems 23)",
-      "interpretacion_preliminar": "La gestión enfrenta resistencias mediante diálogo, apoyo entre pares y estrategias de acompañamiento."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Barreras y oportunidades • ¿Cómo se transforman barreras en oportunidades?",
-      "definicion_teorica": "Los límites pueden ser motor de innovación si la escuela reflexiona y redefine vínculos (Dussel, 2018; Badut de Álvarez et al., 2005).",
-      "extracto_directora": "“La mayoría de los docentes tiene disposición, pero no todos cuentan con las mismas oportunidades de capacitación”",
-      "codigo_dire": "DESDIRE11",
-      "fuente_dire": "(Entrevista a Directora, párr. 27)",
-      "extracto_vicedirectora": "“Todavía hay docentes que prefieren trabajar con cuaderno y lámina, sienten que la tecnología distrae o no confían en los equipos”",
-      "codigo_vice": "DESVICE14",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 44)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "La gestión convierte barreras en oportunidades mediante creatividad, colaboración y articulación con la comunidad."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Proyecciones formativas",
-      "definicion_teorica": "Líneas de proyección y horizontes tecnológicos institucionales a largo plazo.",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "“Me gustaría que los niños puedan aprender programación o robótica. Es algo que hoy parece lejano, pero sería una gran oportunidad para ellos.”",
-      "codigo_vice": "DESVICE15",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 46)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "Visión de futuro orientada a expandir significativamente las capacidades digitales del alumnado."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Limitantes de conectividad",
-      "definicion_teorica": "Brechas de conectividad estructural e inestabilidad técnica de red.",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "“la conectividad es inestable y muchas veces eso frena actividades planificadas con los alumnos”",
-      "codigo_vice": "DESVICE16",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 48)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "La precariedad en redes genera cortes abruptos en dinámicas pedagógicas."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Persistencia institucional",
-      "definicion_teorica": "Modelos alternativos de aprendizaje basados en el goce pedagógico del estudiante.",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "“Sabemos que cuesta, pero creemos que vale la pena insistir; los chicos lo disfrutan y aprenden de otra manera”",
-      "codigo_vice": "DESVICE17",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 50)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "La recepción positiva del alumnado revalida y motoriza los esfuerzos directivos."
-    },
-    {
-      "categoria": "Desafíos y oportunidades",
-      "subcategoria": "Prácticas offline sostenidas",
-      "definicion_teorica": "Uso estratégico de repositorios asincrónicos para independizar la clase.",
-      "extracto_directora": "–",
-      "codigo_dire": "",
-      "fuente_dire": "",
-      "extracto_vicedirectora": "“Cuando no hay conexión, igual tratamos de usar los materiales descargados o planificar en torno a los recursos que ya tenemos; muchas veces recurrimos a actividades offline”",
-      "codigo_vice": "DESVICE18",
-      "fuente_vice": "(Entrevista a la Vicedirectora, párr. 52)",
-      "extracto_docente": "–",
-      "codigo_doc": "",
-      "fuente_doc": "",
-      "interpretacion_preliminar": "Curaduría previa de contenidos interactivos descargables como mecanismo paliativo frente a la falta de internet estable."
-    }  
+      "categoria": "Desafíos y oportunidades de la gestión en la integración de las TIC",
+      "subcategorias": [
+        {
+          "subcategoria": "Falta de recursos tecnológicos",
+          "definicion_teorica": [
+            "Manuel Castells (2001) describe como la lógica de la sociedad red, donde el acceso no es binario (tener o no tener), sino que se define por la calidad y la continuidad de la conexión",
+            "Cabero Almenara (2004), se advierte aquí la \"brecha digital de primer orden\", referida al acceso físico y tecnológico",
+            "Burbules (2012) denomina el \"aprendizaje ubicuo\", aquel que debería suceder en cualquier momento y lugar de la escuela.",
+            "Dussel (2018) identifica como una tensión entre las nuevas alfabetizaciones y las estructuras escolares tradicionales que aún no logran garantizar el soporte material necesario para la innovación.",
+            "Van Dijk (2016) sostiene que la conectividad no constituye un elemento accesorio, sino una condición estructurante para la producción, circulación y apropiación del conocimiento",
+            "Litwin (2005), la mera incorporación de recursos tecnológicos no garantiza, por sí misma, procesos de innovación pedagógica; no obstante, en el contexto analizado, su ausencia o disponibilidad intermitente condiciona significativamente las posibilidades de diseñar propuestas didácticas que integren de manera sustantiva los recursos digitales",
+            "El cambio educativo no puede entenderse como la simple incorporación de nuevas políticas, programas o tecnologías; supone un proceso más profundo de reculturización, en el cual los docentes revisan sus creencias, sus supuestos y sus formas habituales de trabajo. La transformación real ocurre cuando se modifican las relaciones profesionales y se construyen nuevas maneras de colaborar, reflexionar y actuar en la práctica cotidiana (Fullan, 2015, p. 44).",
+            "yack y Cuban (2001) denominan la \"gramática escolar\": ese conjunto de reglas y prácticas arraigadas que suelen resistir las reformas externas. Senge (1990), una organización que aprende es aquella que expande continuamente su capacidad para crear su futuro"
+          ],
+          "directora": [
+            "No siempre tenemos los recursos necesarios para mantener los equipos en funcionamiento; a veces hay computadoras que quedan sin uso porque no tenemos personal técnico que las repare, y eso nos preocupa porque limita las actividades que los docentes pueden planificar con los alumnos (Entrevista a la Directora, párr. 42).",
+            "La mayoría de los docentes tiene disposición, interés y ganas de aprender, pero no todos cuentan con las mismas oportunidades de capacitación; algunos pudieron participar en cursos o programas específicos, mientras que otros no tuvieron acceso por cuestiones de tiempo o disponibilidad (Entrevista a directora, párr. 46)."
+          ],
+          "vicedirectora": [
+            "“Internet tenemos, pero a veces funciona y a veces no..” (Entrevista a la vicedirectora, párr. 61).",
+            "La conectividad es inestable y muchas veces eso frena actividades planificadas con los alumnos; a veces tenemos que cambiar sobre la marcha lo que habíamos preparado o adaptar la clase para continuar sin depender de internet, lo cual genera frustración. (Entrevista a la vicedirectora, párr. 63).",
+            "Hay docentes que todavía sienten miedo de equivocarse frente a los alumnos cuando usan la computadora; les preocupa no saber resolver un problema técnico en el momento o quedar expuestos frente al grupo, y eso les genera inseguridad para incorporar las TIC (Entrevista a la vicedirectora, párr. 69).",
+            "Sabemos que cuesta, pero creemos que vale la pena insistir; los chicos lo disfrutan y aprenden de otra manera. Cada experiencia con las TIC despierta su curiosidad, los motiva a participar y permite que el aprendizaje sea más significativo, creativo y colaborativo. (Entrevista a la vicedirectora, párr. 74)."
+          ],
+          "docentes": [
+            "El 65 % manifestó necesitar más formación práctica en el uso pedagógico de las TIC (Encuesta a docentes, ítem 17)"
+          ],
+          "interpretacion": []
+        },
+        {
+          "subcategoria": "Oportunidades de innovación",
+          "definicion_teorica": [
+            "Jordi Adell (2011) denomina \"didáctica de las TIC\": construcciones reflexivas que se configuran frente a los desafíos previamente identificados",
+            "Robinson (2011), que articula el acompañamiento pedagógico con la planificación estratégica. Bajo esta mirada, el director no es solo un administrador de recursos, sino un promotor de condiciones para que la innovación sea sostenible",
+            "Inés Dussel (2018) identifica como el \"uso cosmético\" o meramente instrumental de las tecnologías",
+            "Perkins (2010) en su teoría del \"aprendizaje pleno\", la verdadera oportunidad de mejora ocurre cuando la gestión logra que la comunidad educativa \"juegue el juego completo\", integrando la técnica, la reflexión y la colaboración para llevar la visión institucional a feliz término",
+            "Murillo (2007) sostiene que el liderazgo pedagógico no se limita a la administración de recursos, sino que implica orientar culturalmente a la institución hacia metas comunes, construyendo sentidos y promoviendo acuerdos progresivos"
+          ],
+          "directora": [
+            "El uso de fondos de la cooperadora escolar y del fondo escolar nos permitió, por ejemplo, comprar equipamiento básico como un proyector que hoy utilizamos de manera compartida entre los docentes; no es mucho, pero tratamos de organizarnos para que todos puedan acceder y aprovecharlo en sus clases. (Entrevista a directora, párr. 50)."
+          ],
+          "vicedirectora": [
+            "No se trata solo de tener computadoras, sino de pensar cómo las usamos para enseñar mejor. La tecnología debe integrarse con sentido pedagógico, orientando su uso hacia la construcción de conocimiento, la participación activa y el desarrollo de competencias críticas y reflexivas en los estudiantes. (Entrevista a la vicedirectora, párr. 78)."
+          ],
+          "docentes": [
+            "el 78 % de los docentes encuestados considera que la gestión directiva impulsa acciones concretas para promover el uso de TIC (Encuesta a docentes, ítem 24)."
+          ],
+          "interpretacion": [
+            "La organización del uso compartido de dispositivos, por ejemplo, demanda instancias de planificación conjunta que favorecen el intercambio profesional y el trabajo interdisciplinario. La necesidad de coordinar tiempos, espacios y recursos tecnológicos promueve una cultura colaborativa que trasciende la mera logística y se proyecta hacia decisiones pedagógicas consensuadas.",
+            "el aprendizaje por proyectos se configura como una estrategia especialmente pertinente para integrar TIC de manera significativa",
+            "La ampliación de los canales de participación estudiantil constituye otra dimensión relevante de estas oportunidades de innovación",
+            "La gestión directiva, en consecuencia, no circunscribe su accionar a facilitar el acceso a dispositivos, sino que procura enmarcar su utilización en una perspectiva pedagógica orientada al fortalecimiento de habilidades cognitivas, sociales y comunicativas. El acompañamiento a los docentes, la generación de espacios de intercambio y la valorización de experiencias innovadoras contribuyen a consolidar una cultura institucional que concibe la tecnología como medio para enriquecer los procesos de enseñanza y aprendizaje.",
+            "Asimismo, la innovación se vincula con la posibilidad de revisar prácticas arraigadas y abrir espacios para la experimentación didáctica. La incorporación gradual de TIC habilita la diversificación de estrategias metodológicas, promoviendo dinámicas más participativas y colaborativas. En este sentido, las oportunidades de innovación no se limitan al plano técnico, sino que impactan en la organización del trabajo escolar, en la redefinición de roles y en la construcción de nuevas formas de interacción pedagógica."
+          ]
+        }
+      ]
+    }
   ]
 }

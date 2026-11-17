@@ -70,6 +70,15 @@ export default function AnalisisSubcategoria() {
                 Categoría: {unidad.categoria}
               </p>
 
+              {unidad.capitulo && (
+                <Link
+                  to={`/capitulo/${unidad.capitulo}`}
+                  className="inline-flex mt-2 text-sm text-slate-400 hover:text-cyan-300"
+                >
+                  Desarrollada en el Capítulo {unidad.capitulo} · {unidad.seccion} →
+                </Link>
+              )}
+
               {unidad.pregunta && (
                 <div className="mt-6 rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
                   <p className="text-xs uppercase tracking-wider text-slate-500 mb-2">

@@ -30,17 +30,17 @@ export default function TesisDashboard() {
     },
     {
       titulo:
-        "Capítulo 2: Rol de la gestión directiva en la promoción de las TIC",
+        "Capítulo 2: Rol de la gestión directiva en la incorporación de las TIC",
       href: "/capitulo/2",
     },
     {
       titulo:
-        "Capítulo 3: Estrategias de la gestión directiva para la incorporación de las TIC",
+        "Capítulo 3: Estrategias de la gestión directiva para promover las TIC",
       href: "/capitulo/3",
     },
     {
       titulo:
-        "Capítulo 4: Desafíos y oportunidades de la gestión directiva en la integración de las TIC",
+        "Capítulo 4: Desafíos y oportunidades de la gestión en la integración de las TIC",
       href: "/capitulo/4",
     },
     {
@@ -461,17 +461,20 @@ const totalCategorias = categorias.filter(
                 {hallazgoAbierto && (
                   <div className="px-4 pb-4">
                     <p className="text-sm leading-relaxed text-slate-300">
-                      La gestión directiva gestiona en la incertidumbre,
-                      en un contexto de escasez y vulnerabilidad,
-                      transformando las dificultades en oportunidades de
-                      aprendizaje, adaptación y resiliencia.
+                      La gestión directiva construye respuestas frente a la
+                      incertidumbre y la escasez, movilizando los recursos,
+                      los saberes y las capacidades de la comunidad educativa
+                      para generar oportunidades de aprendizaje.
                     </p>
 
                     <p className="text-sm leading-relaxed text-slate-400 mt-3">
-                      En este camino, las TIC trascienden su dimensión
-                      instrumental y se convierten en medios de
-                      transformación digital, equidad y generación de
-                      oportunidades.
+                      Promover las TIC significa mucho más que disponer de
+                      tecnología: supone construir las condiciones
+                      institucionales para que esta pueda ser utilizada,
+                      apropiada y puesta al servicio de los propósitos
+                      educativos. Esa capacidad de adaptación expresa una
+                      resiliencia institucional que no debe naturalizar las
+                      desigualdades que la hacen necesaria.
                     </p>
 
                     <div className="mt-4 pt-3 border-t border-slate-800">

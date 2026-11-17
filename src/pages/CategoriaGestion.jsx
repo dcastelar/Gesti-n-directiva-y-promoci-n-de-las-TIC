@@ -107,6 +107,33 @@ export default function CategoriaGestion() {
           </p>
         </div>
 
+        {categoriaMatriz?.objetivo_texto && (
+          <section className="grid md:grid-cols-2 gap-4 mb-10">
+            <div className="rounded-2xl border border-violet-500/30 bg-violet-500/5 p-5">
+              <p className="text-xs uppercase tracking-wider text-violet-300 mb-2">
+                {categoriaMatriz.objetivo}
+              </p>
+              <p className="text-slate-200 leading-relaxed">
+                {categoriaMatriz.objetivo_texto}
+              </p>
+            </div>
+            <div className="rounded-2xl border border-cyan-500/30 bg-cyan-500/5 p-5">
+              <p className="text-xs uppercase tracking-wider text-cyan-300 mb-2">
+                Pregunta de investigación
+              </p>
+              <p className="text-slate-200 leading-relaxed">
+                {categoriaMatriz.pregunta}
+              </p>
+              <Link
+                to={`/capitulo/${categoriaMatriz.capitulo}`}
+                className="inline-flex mt-4 text-sm text-cyan-300 hover:text-cyan-200"
+              >
+                Se desarrolla en el Capítulo {categoriaMatriz.capitulo} →
+              </Link>
+            </div>
+          </section>
+        )}
+
         {/* MÉTRICAS */}
         <section className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-10">
 
@@ -422,6 +449,102 @@ export default function CategoriaGestion() {
           )}
 
         </section>
+
+        {/* =====================================================
+            TRIANGULACIÓN Y HALLAZGO
+        ===================================================== */}
+        {unidades.length > 0 && (
+          <section className="mb-12">
+            <div className="mb-6">
+              <p className="text-sm text-amber-400 uppercase tracking-wider font-semibold mb-2">
+                Triangulación
+              </p>
+              <h2 className="text-2xl font-bold">
+                Cruce de fuentes por subcategoría
+              </h2>
+              <p className="text-slate-400 mt-2 max-w-4xl">
+                Cada fila muestra cuántas evidencias de cada fuente sustentan la
+                subcategoría. La convergencia de teoría, entrevistas, encuesta y
+                documentos es la que permite construir la interpretación y el
+                hallazgo de la categoría.
+              </p>
+            </div>
+            <div className="overflow-x-auto rounded-2xl border border-slate-800">
+              <table className="min-w-[860px] w-full border-collapse text-sm">
+                <thead>
+                  <tr className="bg-slate-800/80 text-left">
+                    {["Subcategoría", "Teoría", "Directora", "Vicedirectora", "Encuesta", "Documentos", "Fuentes"].map((h) => (
+                      <th key={h} className="px-4 py-3 border border-slate-700 text-amber-300 text-xs uppercase tracking-wider">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {unidades.map((u) => {
+                    const dire = (u.entrevistas || []).filter((e) => e.actor === "Directora").length;
+                    const vice = (u.entrevistas || []).filter((e) => e.actor === "Vicedirectora").length;
+                    const valores = [
+                      (u.teoria || []).length,
+                      dire,
+                      vice,
+                      (u.encuesta || []).length,
+                      (u.documentos || []).length,
+                    ];
+                    const fuentes = valores.filter((v) => v > 0).length;
+                    return (
+                      <tr key={u.id} className="hover:bg-slate-800/30">
+                        <td className="px-4 py-3 border border-slate-800">
+                          <Link
+                            to={`/analisis/${encodeURIComponent(u.subcategoria)}`}
+                            className="text-cyan-300 hover:text-cyan-200 font-medium"
+                          >
+                            {u.subcategoria}
+                          </Link>
+                        </td>
+                        {valores.map((v, i) => (
+                          <td key={i} className="px-4 py-3 border border-slate-800 text-center">
+                            {v > 0 ? (
+                              <span className="inline-flex items-center gap-1 text-emerald-300 font-semibold">
+                                ✓ {v}
+                              </span>
+                            ) : (
+                              <span className="text-slate-600">—</span>
+                            )}
+                          </td>
+                        ))}
+                        <td className="px-4 py-3 border border-slate-800 text-center font-bold text-amber-300">
+                          {fuentes} / 5
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-xs text-slate-500">
+              Documentos: documentos institucionales citados en la sección del
+              capítulo correspondiente. Fuente de los datos: anexos «Base de
+              Datos Entrevistas / Encuestas» y «Base de Datos Análisis
+              Documental» del informe final.
+            </p>
+
+            {categoriaMatriz?.hallazgo?.length > 0 && (
+              <div className="mt-8 rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6">
+                <p className="text-xs uppercase tracking-wider text-emerald-300 mb-3">
+                  Hallazgo de la categoría · Conclusiones del informe
+                </p>
+                <div className="space-y-4">
+                  {categoriaMatriz.hallazgo.map((parrafo, i) => (
+                    <p key={i} className="text-slate-200 leading-relaxed">
+                      {parrafo}
+                    </p>
+                  ))}
+                </div>
+              </div>
+            )}
+          </section>
+        )}
 
         {/* =====================================================
             TRAZABILIDAD
