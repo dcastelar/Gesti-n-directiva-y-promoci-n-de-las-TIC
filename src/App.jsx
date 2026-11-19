@@ -11,6 +11,7 @@ import AnalisisSubcategoria from "./pages/AnalisisSubcategoria";
 import Metodologia from "./pages/Metodologia";
 import PorQueEsteTema from "./pages/PorQueEsteTema";
 import PlanMejora from "./pages/PlanMejora";
+import Cierre from "./pages/Cierre";
 import { Analytics } from "@vercel/analytics/react"; // ⬅️ Tu importación está perfecta aquí
 
 // Componente auxiliar para subir al inicio al cambiar de página
@@ -41,6 +42,7 @@ export default function App() {
         <Route path="/metodologia" element={<Metodologia />} />
         <Route path="/por-que-este-tema" element={<PorQueEsteTema />} />
         <Route path="/plan-mejora" element={<PlanMejora />} />
+        <Route path="/cierre" element={<Cierre />} />
       </Routes>
 
       <Analytics /> {/* ⬅️ Colocado aquí rastreará con éxito todas tus rutas */}

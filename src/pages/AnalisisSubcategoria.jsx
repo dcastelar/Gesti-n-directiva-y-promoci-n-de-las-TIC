@@ -35,7 +35,6 @@ export default function AnalisisSubcategoria() {
 
   const entrevistas = unidad?.entrevistas || [];
   const encuestas = unidad?.encuesta || [];
-  const evidenciasAdicionales = unidad?.evidencias_adicionales || [];
   const documentos = unidad?.documentos || [];
   const teorias = unidad?.teoria || [];
 
@@ -258,82 +257,13 @@ export default function AnalisisSubcategoria() {
             </div>
 
             {/* =================================================
-                04 EVIDENCIAS ADICIONALES
-            ================================================== */}
-
-            <section className="rounded-2xl border border-orange-500/30 bg-orange-500/5 p-6">
-              <div className="flex items-center gap-3 mb-5">
-                <span className="w-10 h-10 rounded-xl bg-orange-500/20 flex items-center justify-center font-bold">
-                  04
-                </span>
-
-                <div>
-                  <p className="text-xs uppercase tracking-wider text-orange-400">
-                    Evidencia complementaria
-                  </p>
-
-                  <h2 className="text-2xl font-bold">
-                    Evidencias adicionales
-                  </h2>
-                </div>
-              </div>
-
-              {evidenciasAdicionales.length > 0 ? (
-                <div className="grid gap-4">
-                  {evidenciasAdicionales.map((item, index) => (
-                    <div
-                      key={`${item.codigo || "evidencia"}-${index}`}
-                      className="rounded-xl bg-slate-950/70 border border-slate-800 p-5"
-                    >
-                      <div className="flex flex-wrap justify-between gap-2 mb-3">
-                        <span className="font-bold text-orange-400">
-                          {item.codigo}
-                        </span>
-
-                        <span className="text-sm text-slate-500">
-                          {item.actor || item.fuente}
-                        </span>
-                      </div>
-
-                      {item.extracto && (
-                        <p className="text-lg text-slate-200 leading-relaxed">
-                          “{item.extracto}”
-                        </p>
-                      )}
-
-                      {item.resultado && (
-                        <p className="text-lg text-slate-200 leading-relaxed">
-                          {item.resultado}
-                        </p>
-                      )}
-
-                      <p className="text-xs text-slate-500 mt-3">
-                        {item.fuente}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              ) : (
-                <p className="text-slate-400">
-                  No hay evidencias adicionales registradas.
-                </p>
-              )}
-            </section>
-
-            {/* FLECHA */}
-
-            <div className="text-center text-cyan-400 text-2xl">
-              ↓
-            </div>
-
-            {/* =================================================
-                05 DOCUMENTOS
+                04 DOCUMENTOS
             ================================================== */}
 
             <section className="rounded-2xl border border-sky-500/30 bg-sky-500/5 p-6">
               <div className="flex items-center gap-3 mb-5">
                 <span className="w-10 h-10 rounded-xl bg-sky-500/20 flex items-center justify-center font-bold">
-                  05
+                  04
                 </span>
 
                 <div>
@@ -378,13 +308,13 @@ export default function AnalisisSubcategoria() {
             </div>
 
             {/* =================================================
-                06 MARCO TEÓRICO
+                05 MARCO TEÓRICO
             ================================================== */}
 
             <section className="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6">
               <div className="flex items-center gap-3 mb-5">
                 <span className="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center font-bold">
-                  06
+                  05
                 </span>
 
                 <div>
@@ -452,13 +382,13 @@ export default function AnalisisSubcategoria() {
             </div>
 
             {/* =================================================
-                07 TRIANGULACIÓN / INTERPRETACIÓN
+                06 TRIANGULACIÓN / INTERPRETACIÓN
             ================================================== */}
 
             <section className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-6">
               <div className="flex items-center gap-3 mb-5">
                 <span className="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center font-bold">
-                  07
+                  06
                 </span>
 
                 <div>
@@ -504,7 +434,7 @@ export default function AnalisisSubcategoria() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
 
                 <div className="rounded-xl bg-slate-900 p-4 border border-slate-800">
                   <p className="text-xs text-slate-500">
@@ -523,16 +453,6 @@ export default function AnalisisSubcategoria() {
 
                   <p className="text-3xl font-bold text-blue-400 mt-2">
                     {encuestas.length}
-                  </p>
-                </div>
-
-                <div className="rounded-xl bg-slate-900 p-4 border border-slate-800">
-                  <p className="text-xs text-slate-500">
-                    Evidencias
-                  </p>
-
-                  <p className="text-3xl font-bold text-orange-400 mt-2">
-                    {evidenciasAdicionales.length}
                   </p>
                 </div>
 

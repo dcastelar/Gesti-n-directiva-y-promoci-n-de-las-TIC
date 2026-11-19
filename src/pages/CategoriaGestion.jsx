@@ -357,8 +357,6 @@ export default function CategoriaGestion() {
 
                 const entrevistas = unidad.entrevistas || [];
                 const encuestas = unidad.encuesta || [];
-                const evidencias =
-                  unidad.evidencias_adicionales || [];
                 const teorias = unidad.teoria || [];
 
                 return (
@@ -397,7 +395,7 @@ export default function CategoriaGestion() {
                     )}
 
                     {/* MÉTRICAS */}
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <div className="grid grid-cols-3 gap-3">
 
                       <div className="rounded-xl bg-slate-950/70 p-3">
                         <p className="text-xs text-slate-500">
@@ -416,16 +414,6 @@ export default function CategoriaGestion() {
 
                         <p className="text-lg font-semibold mt-1">
                           {encuestas.length}
-                        </p>
-                      </div>
-
-                      <div className="rounded-xl bg-slate-950/70 p-3">
-                        <p className="text-xs text-slate-500">
-                          Evidencias
-                        </p>
-
-                        <p className="text-lg font-semibold mt-1">
-                          {evidencias.length}
                         </p>
                       </div>
 

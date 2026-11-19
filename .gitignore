@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Música del cierre (uso local en la defensa, con derechos de autor: no publicar)
+public/documentos/cierre/musica-cierre.mp3
