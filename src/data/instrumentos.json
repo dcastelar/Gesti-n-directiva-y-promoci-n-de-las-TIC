@@ -56,8 +56,7 @@
           { "n": "1", "t": "La gestión directiva promueve activamente el uso de TIC en la escuela." },
           { "n": "2", "t": "Las decisiones del equipo directivo han favorecido la integración de TIC en la práctica docente." },
           { "n": "3", "t": "La gestión directiva genera un ambiente institucional favorable para el uso de TIC." }
-        ],
-        "abierta": "¿De qué manera percibe que el rol de la gestión directiva incide en su trabajo con TIC?"
+        ]
       },
       {
         "categoria": "Categoría 2: Estrategias de gestión directiva",
@@ -66,8 +65,7 @@
           { "n": "5", "t": "El equipo directivo fomenta la capacitación docente en el uso de TIC.", "destacado": true },
           { "n": "6", "t": "Se organizan espacios de trabajo colaborativo entre docentes para compartir experiencias con TIC." },
           { "n": "7", "t": "La planificación institucional contempla el uso de TIC como parte de los objetivos pedagógicos." }
-        ],
-        "abierta": "¿Qué estrategias considera más efectivas para integrar TIC en la práctica escolar?"
+        ]
       },
       {
         "categoria": "Categoría 3: Dificultades de la gestión",
@@ -76,8 +74,7 @@
           { "n": "9", "t": "Considero que la falta de tiempo institucional limita la incorporación de TIC." },
           { "n": "10", "t": "La resistencia de algunos docentes dificulta la integración de TIC." },
           { "n": "11", "t": "Mi formación docente inicial o continua no ha sido suficiente para integrar TIC de manera pedagógica." }
-        ],
-        "abierta": "¿Qué obstáculos encuentra usted para usar TIC en su práctica docente?"
+        ]
       },
       {
         "categoria": "Categoría 4: Oportunidades de la gestión",
@@ -86,8 +83,7 @@
           { "n": "13", "t": "La incorporación de TIC facilita la innovación pedagógica." },
           { "n": "14", "t": "El uso de TIC fortalece la participación de la comunidad escolar." },
           { "n": "15", "t": "La gestión directiva impulsa proyectos que aprovechan las TIC como oportunidad de mejora institucional." }
-        ],
-        "abierta": "¿Qué oportunidades observa en la escuela a partir de la incorporación de TIC?"
+        ]
       }
     ]
   },
