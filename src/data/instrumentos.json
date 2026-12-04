@@ -1,0 +1,108 @@
+{
+  "entrevista": {
+    "titulo": "Guía de entrevista semiestructurada",
+    "destinatarios": "Directora y vicedirectora",
+    "nota": "12 preguntas, 3 por cada bloque. Al ser semiestructurada, el orden y las repreguntas se adaptaron a la conversación.",
+    "bloques": [
+      {
+        "categoria": "Categoría 1: Rol de la gestión directiva",
+        "items": [
+          { "n": "1", "t": "¿De qué manera perciben ustedes que la gestión directiva influye en la incorporación de TIC en la escuela?" },
+          { "n": "2", "t": "¿Cómo logran articular las políticas educativas externas con las necesidades y particularidades de la escuela?" },
+          { "n": "3", "t": "¿Qué decisiones consideran más significativas que tomaron respecto al uso de TIC en los últimos años?" }
+        ]
+      },
+      {
+        "categoria": "Categoría 2: Estrategias de gestión directiva",
+        "items": [
+          { "n": "4", "t": "¿Qué estrategias concretas han implementado para favorecer el uso pedagógico de las TIC en la escuela?" },
+          { "n": "5", "t": "¿Cómo organizan los tiempos y recursos para que los docentes puedan formarse en el uso de estas tecnologías?", "destacado": true },
+          { "n": "6", "t": "¿De qué manera involucran a los docentes y al resto de la comunidad escolar en la planificación de proyectos con TIC?" }
+        ]
+      },
+      {
+        "categoria": "Categoría 3: Dificultades de la gestión",
+        "items": [
+          { "n": "7", "t": "¿Cuáles son las principales dificultades que encuentran a la hora de incorporar TIC en la institución?" },
+          { "n": "8", "t": "¿Qué estrategias utilizaron para superar esas dificultades o al menos reducir su impacto en la práctica docente?" },
+          { "n": "9", "t": "¿Cómo manejan la resistencia al cambio, tanto en el personal docente como en la comunidad escolar?" }
+        ]
+      },
+      {
+        "categoria": "Categoría 4: Oportunidades de la gestión",
+        "items": [
+          { "n": "10", "t": "¿Qué oportunidades creen que ha generado la incorporación de TIC en el trabajo pedagógico y en la organización escolar?" },
+          { "n": "11", "t": "¿Han identificado experiencias innovadoras en la escuela que se originaron gracias al uso de TIC?" },
+          { "n": "12", "t": "Mirando hacia adelante, ¿qué proyectos o iniciativas consideran prioritarias para seguir fortaleciendo el uso de TIC en la institución?" }
+        ]
+      }
+    ]
+  },
+  "encuesta": {
+    "titulo": "Guía de encuesta a docentes",
+    "destinatarios": "Uso e integración de TIC en la Escuela Primaria N.º 4774",
+    "nota": "Instrucciones: marque con una X la opción que mejor refleje su opinión.",
+    "escala": [
+      "1 = Totalmente en desacuerdo",
+      "2 = En desacuerdo",
+      "3 = Ni de acuerdo ni en desacuerdo",
+      "4 = De acuerdo",
+      "5 = Totalmente de acuerdo"
+    ],
+    "bloques": [
+      {
+        "categoria": "Categoría 1: Rol de la gestión directiva",
+        "items": [
+          { "n": "1", "t": "La gestión directiva promueve activamente el uso de TIC en la escuela." },
+          { "n": "2", "t": "Las decisiones del equipo directivo han favorecido la integración de TIC en la práctica docente." },
+          { "n": "3", "t": "La gestión directiva genera un ambiente institucional favorable para el uso de TIC." }
+        ],
+        "abierta": "¿De qué manera percibe que el rol de la gestión directiva incide en su trabajo con TIC?"
+      },
+      {
+        "categoria": "Categoría 2: Estrategias de gestión directiva",
+        "items": [
+          { "n": "4", "t": "La escuela cuenta con proyectos institucionales que integran TIC en los procesos de enseñanza y aprendizaje." },
+          { "n": "5", "t": "El equipo directivo fomenta la capacitación docente en el uso de TIC.", "destacado": true },
+          { "n": "6", "t": "Se organizan espacios de trabajo colaborativo entre docentes para compartir experiencias con TIC." },
+          { "n": "7", "t": "La planificación institucional contempla el uso de TIC como parte de los objetivos pedagógicos." }
+        ],
+        "abierta": "¿Qué estrategias considera más efectivas para integrar TIC en la práctica escolar?"
+      },
+      {
+        "categoria": "Categoría 3: Dificultades de la gestión",
+        "items": [
+          { "n": "8", "t": "En la escuela existen dificultades de infraestructura tecnológica (equipos, conectividad, mantenimiento)." },
+          { "n": "9", "t": "Considero que la falta de tiempo institucional limita la incorporación de TIC." },
+          { "n": "10", "t": "La resistencia de algunos docentes dificulta la integración de TIC." },
+          { "n": "11", "t": "Mi formación docente inicial o continua no ha sido suficiente para integrar TIC de manera pedagógica." }
+        ],
+        "abierta": "¿Qué obstáculos encuentra usted para usar TIC en su práctica docente?"
+      },
+      {
+        "categoria": "Categoría 4: Oportunidades de la gestión",
+        "items": [
+          { "n": "12", "t": "El uso de TIC enriquece las estrategias de enseñanza y aprendizaje." },
+          { "n": "13", "t": "La incorporación de TIC facilita la innovación pedagógica." },
+          { "n": "14", "t": "El uso de TIC fortalece la participación de la comunidad escolar." },
+          { "n": "15", "t": "La gestión directiva impulsa proyectos que aprovechan las TIC como oportunidad de mejora institucional." }
+        ],
+        "abierta": "¿Qué oportunidades observa en la escuela a partir de la incorporación de TIC?"
+      }
+    ]
+  },
+  "documental": {
+    "titulo": "Guía de análisis documental",
+    "destinatarios": "Escuela Primaria N.º 4774 · Promoción de TIC",
+    "nota": "Para cada tipo de documento se definió qué buscar y cómo analizarlo.",
+    "columnas": ["Tipo de documento", "Ejemplo / fuente", "Objetivo de análisis", "Forma de análisis"],
+    "filas": [
+      ["Escritos institucionales", "Actas de reuniones de equipo directivo, proyectos escolares, planes TIC, informes de la escuela", "Identificar decisiones, estrategias y planificación del equipo directivo respecto a TIC", "Lectura minuciosa y categorización por temática; identificar acciones concretas de promoción de TIC; relacionar con normativas vigentes"],
+      ["Normativas y documentos oficiales", "Resoluciones del Ministerio de Educación, decretos provinciales sobre TIC, documentos curriculares", "Analizar el marco normativo y las obligaciones institucionales que guían la promoción de TIC", "Comparar las disposiciones normativas con la implementación práctica en la escuela; extraer lineamientos aplicables"],
+      ["Documentos visuales", "Fotografías de aulas con TIC, material gráfico de proyectos escolares, diagramas de planificación", "Observar evidencia física de incorporación de TIC y su uso en actividades educativas", "Análisis descriptivo y comparativo; relacionar con estrategias documentadas en actas y proyectos"],
+      ["Documentos audiovisuales", "Videos institucionales, grabaciones de reuniones o capacitaciones", "Reconstruir la dinámica de gestión directiva y la comunicación de estrategias TIC", "Observación detallada de interacciones, roles y decisiones; codificación de elementos significativos para la promoción de TIC"],
+      ["Documentos privados", "Notas internas, correos electrónicos del equipo directivo, agendas de planificación", "Obtener información sobre planificación, decisiones internas y coordinación de acciones TIC", "Lectura crítica y contextualizada; verificar consistencia con documentos oficiales y evidencias de campo"],
+      ["Documentos históricos / antecedentes", "Proyectos anteriores de TIC, informes de años previos", "Comprender la evolución de la promoción de TIC en la escuela y cambios en la gestión directiva", "Análisis comparativo y contextualizado; establecer relaciones diacrónicas y sincrónicas con la realidad"]
+    ]
+  }
+}

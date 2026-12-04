@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 /* ==========================================================
    CIERRE DE LA DEFENSA
-   1) Vuelo satelital: del espacio a Sudamérica, Salta y la zona sur
+   1) Vuelo satelital: del espacio a Sudamérica, Salta y la zona sudeste
    2) Mapa del barrio con la ubicación de la escuela
    3) Recorrido fotográfico con frases de las conclusiones
    4) Frase final + QR
@@ -22,7 +22,7 @@ const CORTA = Math.round(BEAT * 8);
 const LARGA = Math.round(BEAT * 12);
 const FINAL = Math.round(BEAT * 24);
 
-// Escuela (zona sur de Salta) y encuadre del mapa de la Figura 1
+// Escuela (zona sudeste de Salta) y encuadre del mapa de la Figura 1
 const CENTRO_CIUDAD = [-65.425, -24.826];
 const PIN_FIGURA = { x: 65.5, y: 70.9 }; // posición del pin en figura-1-mapa.jpg (%)
 
@@ -119,7 +119,7 @@ function cargarMapLibre() {
   });
 }
 
-export default function Cierre() {
+function CierreAnimado() {
   // inicio | vuelo | barrio | fotos | fin
   const [fase, setFase] = useState("inicio");
   const [idx, setIdx] = useState(0);
@@ -286,7 +286,7 @@ export default function Cierre() {
       await esperar(5000);
       if (!sigue()) return;
 
-      setEtiqueta({ texto: "Ciudad de Salta · Zona sur", sub: "" });
+      setEtiqueta({ texto: "Ciudad de Salta · Zona sudeste", sub: "" });
       m.flyTo({ center: CENTRO_CIUDAD, zoom: 13.2, duration: 6000, curve: 1.5 });
       await esperar(6200);
       if (!sigue()) return;
@@ -608,4 +608,90 @@ export default function Cierre() {
       )}
     </div>
   );
+}
+
+/* ==========================================================
+   Si en la notebook está el video final (public/documentos/cierre/
+   cierre-defensa.mp4, no se sube al repositorio), se reproduce ese
+   video. Si no está (web pública), se muestra la versión animada.
+========================================================== */
+const VIDEO = `${BASE}/cierre-defensa.mp4`;
+
+function CierreVideo() {
+  const ref = useRef(null);
+  const [jugando, setJugando] = useState(false);
+
+  const comenzar = () => {
+    const v = ref.current;
+    if (!v) return;
+    v.currentTime = 0;
+    v.play().catch(() => {});
+    setJugando(true);
+    try {
+      (v.parentElement || v).requestFullscreen?.();
+    } catch {
+      /* sin pantalla completa */
+    }
+  };
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === " " && jugando) {
+        e.preventDefault();
+        const v = ref.current;
+        if (v.paused) v.play(); else v.pause();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [jugando]);
+
+  return (
+    <div className="fixed inset-0 bg-black text-white" style={{ background: ESTRELLAS }}>
+      <video
+        ref={ref}
+        src={VIDEO}
+        preload="auto"
+        playsInline
+        className="absolute inset-0 w-full h-full object-contain bg-black transition-opacity duration-700"
+        style={{ opacity: jugando ? 1 : 0 }}
+      />
+      {!jugando && (
+        <div className="absolute inset-0 flex flex-col items-center justify-center gap-6 px-6 text-center">
+          <p className="font-mono text-cyan-300 uppercase tracking-[0.35em] text-xs">
+            Cierre de la defensa
+          </p>
+          <h1 className="text-3xl md:text-5xl font-black max-w-3xl leading-tight">
+            Del planeta al Barrio Libertad
+          </h1>
+          <button
+            type="button"
+            onClick={comenzar}
+            className="rounded-full bg-cyan-400 px-8 py-3 text-lg font-bold text-slate-950 hover:bg-cyan-300 transition"
+          >
+            ▶ Comenzar
+          </button>
+          <p className="text-slate-500 text-xs">Espacio = pausa · Esc = salir de pantalla completa</p>
+          <Link to="/" className="text-slate-400 text-sm hover:text-cyan-300">
+            ← Volver al inicio
+          </Link>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default function Cierre() {
+  const [hayVideo, setHayVideo] = useState(null);
+
+  useEffect(() => {
+    fetch(VIDEO, { method: "HEAD" })
+      .then((r) =>
+        setHayVideo(r.ok && (r.headers.get("content-type") || "").includes("video"))
+      )
+      .catch(() => setHayVideo(false));
+  }, []);
+
+  if (hayVideo === null) return <div className="fixed inset-0 bg-black" />;
+  return hayVideo ? <CierreVideo /> : <CierreAnimado />;
 }
