@@ -1116,15 +1116,42 @@ function Llegar({ jugando, setJugando }) {
 /*  ESCENARIO 16:9 Y NAVEGACIÓN                               */
 /* ---------------------------------------------------------- */
 
+/* Escala la diapositiva (1600×900) a la pantalla.
+   En celular vertical deja lugar abajo para la barra de controles. */
+const BARRA = 84;
 function useEscala() {
-  const [s, setS] = useState(1);
+  const medir = () => {
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    const tactil = window.matchMedia?.("(pointer: coarse)").matches ?? false;
+    const retrato = tactil && h > w;
+    const alto = retrato ? h - BARRA : h;
+    return { escala: Math.min(w / 1600, alto / 900), retrato, tactil, centroY: alto / 2 };
+  };
+  const [m, setM] = useState(() =>
+    typeof window === "undefined" ? { escala: 1, retrato: false, tactil: false, centroY: 450 } : medir()
+  );
   useEffect(() => {
-    const f = () => setS(Math.min(window.innerWidth / 1600, window.innerHeight / 900));
+    const f = () => setM(medir());
     f();
     window.addEventListener("resize", f);
-    return () => window.removeEventListener("resize", f);
+    window.addEventListener("orientationchange", f);
+    return () => {
+      window.removeEventListener("resize", f);
+      window.removeEventListener("orientationchange", f);
+    };
   }, []);
-  return s;
+  return m;
+}
+
+/* Pantalla completa; en celulares Android intenta además girar a horizontal. */
+function pantallaCompleta() {
+  if (document.fullscreenElement) {
+    document.exitFullscreen?.();
+    return;
+  }
+  const p = document.documentElement.requestFullscreen?.();
+  p?.then(() => screen.orientation?.lock?.("landscape").catch(() => {})).catch(() => {});
 }
 
 function cargarFuentes() {
@@ -1248,8 +1275,39 @@ function Presentador() {
   );
 }
 
+function BotonTactil({ children, onClick, desactivado = false, etiqueta, flotante = false, style }) {
+  return (
+    <button
+      type="button"
+      aria-label={etiqueta}
+      disabled={desactivado}
+      onClick={(e) => {
+        e.stopPropagation();
+        onClick();
+      }}
+      onTouchEnd={(e) => e.stopPropagation()}
+      className={flotante ? "fixed" : ""}
+      style={{
+        width: 56,
+        height: 56,
+        borderRadius: 999,
+        border: "none",
+        fontSize: 22,
+        color: "#fff",
+        background: flotante ? "rgba(11,16,32,.55)" : "rgba(255,255,255,.1)",
+        opacity: desactivado ? 0.3 : 1,
+        zIndex: 40,
+        ...style,
+      }}
+    >
+      {children}
+    </button>
+  );
+}
+
 function Presentacion() {
-  const escala = useEscala();
+  const { escala, retrato, tactil, centroY } = useEscala();
+  const toque = useRef(null);
   const [i, setI] = useState(() => {
     try {
       const v = Number(sessionStorage.getItem("defensa-slide"));
@@ -1316,10 +1374,7 @@ function Presentacion() {
       else if (e.key === "Home") ir(0);
       else if (e.key === "End") ir(total - 1);
       else if (e.key.toLowerCase() === "n") setNotas((v) => !v);
-      else if (e.key.toLowerCase() === "f") {
-        if (document.fullscreenElement) document.exitFullscreen?.();
-        else document.documentElement.requestFullscreen?.().catch(() => {});
-      } else if (e.key.toLowerCase() === "p") {
+      else if (e.key.toLowerCase() === "f") pantallaCompleta(); else if (e.key.toLowerCase() === "p") {
         window.open(`${window.location.pathname}?modo=presentador`, "presentador", "width=900,height=760");
       }
     };
@@ -1331,11 +1386,27 @@ function Presentacion() {
   const oscura = ["problema", "conclusion", "llegar"].includes(s.tipo);
 
   return (
-    <div className="fixed inset-0 overflow-hidden select-none" style={{ background: "#0B1020" }}>
+    <div
+      className="fixed inset-0 overflow-hidden select-none"
+      style={{ background: "#0B1020", touchAction: "pan-y" }}
+      onTouchStart={(e) => {
+        const t = e.touches[0];
+        toque.current = { x: t.clientX, y: t.clientY };
+      }}
+      onTouchEnd={(e) => {
+        const ini = toque.current;
+        toque.current = null;
+        if (!ini || jugando) return;
+        const t = e.changedTouches[0];
+        const dx = t.clientX - ini.x;
+        const dy = t.clientY - ini.y;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) (dx < 0 ? sig : ant)();
+      }}
+    >
       <style>{KEYFRAMES}</style>
       <div
         className="absolute overflow-hidden"
-        style={{ width: 1600, height: 900, left: "50%", top: "50%", transform: `translate(-50%, -50%) scale(${escala})`, background: C.papel }}
+        style={{ width: 1600, height: 900, left: "50%", top: centroY, transform: `translate(-50%, -50%) scale(${escala})`, background: C.papel }}
       >
         <div key={i} className="absolute inset-0" style={{ animation: "d-fade .5s ease-out both" }}>
           <Diapositiva s={s} jugando={jugando} setJugando={setJugando} />
@@ -1355,6 +1426,39 @@ function Presentacion() {
           </>
         )}
       </div>
+
+      {retrato && (
+        <p
+          className="absolute text-center"
+          style={{ left: 16, right: 16, top: centroY + (900 * escala) / 2 + 14, fontFamily: SANS, fontSize: 14, color: "#ffffff99" }}
+        >
+          Girá el celular para verla más grande · deslizá para pasar
+        </p>
+      )}
+
+      {tactil && retrato && (
+        <div
+          className="fixed flex items-center justify-between"
+          style={{ left: 0, right: 0, bottom: 0, height: BARRA, padding: "0 14px env(safe-area-inset-bottom)", background: "#121a30", fontFamily: SANS, color: "#fff", zIndex: 40 }}
+        >
+          <BotonTactil onClick={ant} desactivado={i === 0} etiqueta="Anterior">◀</BotonTactil>
+          <span style={{ fontSize: 16, fontWeight: 700 }}>{i + 1} / {total}</span>
+          {document.fullscreenEnabled && (
+            <BotonTactil onClick={pantallaCompleta} etiqueta="Pantalla completa">⛶</BotonTactil>
+          )}
+          <BotonTactil onClick={sig} desactivado={i === total - 1} etiqueta="Siguiente">▶</BotonTactil>
+        </div>
+      )}
+
+      {tactil && !retrato && !jugando && (
+        <>
+          <BotonTactil flotante onClick={ant} desactivado={i === 0} etiqueta="Anterior" style={{ left: 10, bottom: 10 }}>◀</BotonTactil>
+          <BotonTactil flotante onClick={sig} desactivado={i === total - 1} etiqueta="Siguiente" style={{ right: 10, bottom: 10 }}>▶</BotonTactil>
+          {document.fullscreenEnabled && !document.fullscreenElement && (
+            <BotonTactil flotante onClick={pantallaCompleta} etiqueta="Pantalla completa" style={{ right: 10, top: 10 }}>⛶</BotonTactil>
+          )}
+        </>
+      )}
 
       {notas && (
         <div className="fixed overflow-y-auto" style={{ right: 16, top: 16, bottom: 16, width: 420, background: "rgba(245,240,230,.97)", borderRadius: 18, padding: 22, boxShadow: "0 20px 50px rgba(0,0,0,.35)", zIndex: 50 }}>
