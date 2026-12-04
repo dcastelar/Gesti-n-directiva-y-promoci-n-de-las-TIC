@@ -7,7 +7,7 @@ export default function Encuestas() {
   const urlEncuesta = "https://surveymars.com/app/share-verify?activityId=iuwzs9CwU&type=5&title=Encuesta%20sobre%20el%20uso%20de%20TIC%20en%20la%20Escuela%20Primaria%20N.%C2%BA%204774%20%E2%80%9CGeneral%20Juan%20Jos%C3%A9%20Valle%E2%80%9D&language=9&key=d5173139691b44e79020e789b666fd0d";
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white p-4 md:p-8">
+    <div className="compacto-movil min-h-screen bg-slate-950 text-white p-4 md:p-8">
       <div className="max-w-6xl mx-auto">
         
         <button

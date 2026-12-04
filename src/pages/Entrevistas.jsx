@@ -118,7 +118,7 @@ if (!respuesta.ok) {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="compacto-movil min-h-screen bg-slate-950 text-white">
 
       <div className="max-w-7xl mx-auto px-6 md:px-10 py-8">
 
