@@ -126,12 +126,13 @@ const SLIDES = [
     min: 2.5,
     notas: {
       guion: [
-        "Para responder estas preguntas trabajé con un enfoque cualitativo. ¿Por qué cualitativo? Porque no buscaba medir cuánta tecnología hay en la escuela, sino comprender cómo la dirección promueve las TIC: qué decide, por qué lo decide y en qué condiciones. Eso solo se entiende desde la mirada de los propios actores y en relación con su contexto, como plantea Hernández Sampieri. Lo complementé con datos de una encuesta a docentes, pero con finalidad descriptiva: los números sirven para describir y para contrastar lo que dicen las directivas, no vuelven cuantitativa la investigación.",
-        "La estrategia es el estudio de caso, porque me interesa una escuela concreta, la N.º 4774 del Barrio Libertad, con su organización, sus recursos, sus docentes y su comunidad, y estudiarla a fondo sin separarla de su contexto. Un estudio de caso no generaliza, pero permite comprender bien una realidad y ayuda a pensar otras escuelas parecidas. El alcance es exploratorio-descriptivo: exploratorio porque se acerca a un tema y a una escuela que no habían sido estudiados de esta manera, y descriptivo porque cuenta qué hace la gestión, con qué recursos y con qué dificultades. Y el corte es transversal, porque mira un momento concreto: el ciclo lectivo 2025.",
+        "Para responder estas preguntas trabajé con un enfoque cualitativo, con apoyo de datos cuantitativos descriptivos. ¿Por qué cualitativo? Porque no buscaba medir cuánta tecnología hay en la escuela, sino comprender cómo la dirección promueve las TIC: qué decide, por qué lo decide y en qué condiciones. Eso solo se entiende desde la mirada de los propios actores y en relación con su contexto, como plantea Hernández Sampieri. Lo complementé con datos de una encuesta a docentes, pero con finalidad descriptiva: los números sirven para describir y para contrastar lo que dicen las directivas, no vuelven cuantitativa la investigación.",
+        "La estrategia es el estudio de caso, porque me interesa una escuela concreta, la N.º 4774 del Barrio Libertad, con su organización, sus recursos, sus docentes y su comunidad, y estudiarla a fondo sin separarla de su contexto. Un estudio de caso no generaliza, pero permite comprender bien una realidad y ayuda a pensar otras escuelas parecidas. El alcance es exploratorio-descriptivo: exploratorio porque se acerca a un tema y a una escuela que no habían sido estudiados de esta manera, y descriptivo porque cuenta qué hace la gestión, con qué recursos y con qué dificultades. Y el corte es transversal: los datos se relevaron en un único momento, el ciclo lectivo 2025, sin seguir su evolución en el tiempo.",
         "La unidad de análisis es la gestión directiva de la escuela, y el muestreo fue intencional, como plantean Yuni y Urbano: elegí a los participantes por su vínculo con el objeto de estudio. Por ejemplo, entrevisté a la directora y a la vicedirectora porque son quienes toman las decisiones sobre las TIC, y encuesté a docentes de distintos ciclos porque son quienes llevan esas decisiones al aula.",
         "Entrevistas a directora y vicedirectora (profundidad); encuesta a 15 docentes de distintos ciclos sobre 62 (amplitud); análisis documental: PEI, PCI, actas y Plan de Mejora (registro institucional).",
         "Los tres instrumentos comparten los mismos cuatro bloques: Rol, Estrategias, Dificultades y Oportunidades. Eso es lo que permite triangular.",
         "Ajuste respecto del proyecto: la encuesta pasó de 3 a 15 docentes para fortalecer la triangulación. No cambió el enfoque, el método ni los objetivos.",
+        "[Si preguntan por qué no es mixto] La encuesta (n = 15) describe y complementa lo que dicen las directivas; no busca generalizar ni probar hipótesis. Por eso los datos cuantitativos son de apoyo y el enfoque sigue siendo cualitativo.",
       ],
       teoria: [
         { autor: "Hernández Sampieri et al. (2014)", idea: "El enfoque cualitativo comprende los fenómenos desde la perspectiva de los participantes; el estudio de caso aborda una unidad en profundidad." },
@@ -148,22 +149,17 @@ const SLIDES = [
     tipo: "operacionalizacion",
     seccion: "Metodología · Del objetivo a la categoría",
     titulo: "Del objetivo a la categoría",
-    min: 2.5,
+    min: 2,
     notas: {
       guion: [
         "Esta diapositiva tiene dos momentos: lo que hice antes de ir a la escuela (arriba) y lo que hice después, con los datos ya recogidos (abajo).",
-        "ANTES DEL CAMPO. Los instrumentos no los inventé de cero: salen de los objetivos. Cada objetivo me dio una categoría; desde el marco teórico la desagregué en subcategorías; cada subcategoría en indicadores, es decir, algo concreto que se pueda observar o preguntar; y cada indicador lo convertí en ítems de los tres instrumentos. Yuni y Urbano llaman a esto operacionalización: pasar del concepto teórico al referente empírico.",
-        "Ejemplo: el objetivo de describir las estrategias me dio la categoría Estrategias; una subcategoría es la formación docente; un indicador es que el equipo directivo fomenta la capacitación. Ese indicador aparece en los tres instrumentos: en la entrevista, la pregunta 5, cómo organizan los tiempos y recursos para que los docentes se formen; en la encuesta, el ítem 5, «El equipo directivo fomenta la capacitación docente en el uso de TIC», con una escala de 1 a 5; y en el análisis documental, la búsqueda en actas y proyectos de decisiones y estrategias del equipo directivo. Los tres preguntan por lo mismo desde fuentes distintas, y eso es lo que después me permite triangular.",
-        "Los instrumentos se organizaron en cuatro bloques: Rol, Estrategias, Dificultades y Oportunidades. La entrevista tiene 12 preguntas, tres por bloque; la encuesta tiene 15 afirmaciones con escala de acuerdo de 1 a 5, agrupadas en esos mismos bloques; y la guía de análisis documental indica qué buscar en cada tipo de documento.",
-        "[Hacer clic en una de las tres tarjetas para abrir la guía completa. Se abre en otra pestaña con el ítem del ejemplo resaltado en naranja, y desde ahí se puede pasar a las otras dos guías.] Estas son las guías con las que fui a la escuela. En la entrevista, las doce preguntas siguen los cuatro bloques; en la encuesta, cada bloque tiene sus afirmaciones con una escala de acuerdo de 1 a 5, lo que me permitió ver tendencias en los quince docentes; y la guía documental define, para cada tipo de documento, qué buscar y cómo leerlo. No hace falta recorrerlas enteras: alcanza con mostrar que el ejemplo de la diapositiva está en las tres.",
-        "Atlas.ti fue un apoyo en ese armado: le cargué el planteo del problema, los objetivos y el marco teórico, y me propuso conceptos y posibles preguntas. Yo las revisé, descarté las que no servían y ajusté las demás. Las decisiones sobre qué preguntar fueron mías.",
-        "DESPUÉS DEL CAMPO. Con dos entrevistas, quince encuestas y los documentos tenía mucho material. Reducir los datos es ordenarlo para poder analizarlo, y lo hice en tres pasos.",
-        "1. Codificar: a cada fragmento le puse un código que dice de qué categoría habla y quién lo dice. Por ejemplo, ROLDIRE1 es una cita de la directora sobre el rol de la gestión; ESTDOCE es una respuesta de los docentes sobre estrategias.",
-        "2. Reducir: comparé lo que había previsto antes del campo con lo que apareció en los datos. Algunas subcategorías se confirmaron: la formación docente pasó a ser «Construcción de una cultura institucional de acompañamiento y formación docente». Otras se reagruparon: infraestructura y conectividad quedaron juntas en «Falta de recursos tecnológicos». Y otras emergieron de los datos, como «Gestión de recursos en contextos de escasez» o «Decisiones situadas». Cisterna distingue justamente entre categorías apriorísticas, que se definen antes, y emergentes, que surgen del campo.",
-        "Lo mismo pasó con los bloques: entré al campo con cuatro (Rol, Estrategias, Dificultades y Oportunidades), pero en los datos las dificultades y las oportunidades aparecían juntas, porque la escuela responde a cada falta buscando una alternativa. Por eso las reagrupé en una sola categoría: Desafíos y oportunidades.",
-        "Así quedaron 3 categorías, alineadas con los objetivos: Rol de la gestión directiva (objetivo general), con 4 subcategorías; Estrategias (objetivo específico 1), con 4; y Desafíos y oportunidades (objetivos específicos 2 y 3), con 2. En total, 10 subcategorías.",
-        "3. Ordenar: todo quedó en dos matrices, que están en los anexos. El Anexo 1 reúne entrevistas y encuestas; el Anexo 2, el análisis documental. Cada fila tiene la subcategoría, su definición teórica, lo que dijo la directora, lo que dijo la vicedirectora, lo que respondieron los docentes y mi interpretación. Esas matrices son la base de la triangulación que muestro en la diapositiva siguiente.",
-        "[Abrir el chip «Ejemplo · Decisiones situadas».] Les muestro un caso. El objetivo general me dio la categoría Rol de la gestión directiva, que quedó con cuatro subcategorías. Una de ellas, Decisiones situadas, no la tenía prevista: surgió de los datos. ¿Por qué la sostengo? Porque las cuatro fuentes dicen lo mismo: la directora busca proyectos que se puedan sostener en el tiempo, la vicedirectora prioriza lo que se puede hacer con los recursos reales, el 53 % de los docentes dice que los proyectos se eligen según los recursos, y el Plan de Mejora parte del diagnóstico de la propia escuela. Leído desde Bolívar, interpreto que la dirección planifica de manera situada, con lo que la escuela tiene. [Volver a la presentación.]",
+        "ANTES DEL CAMPO. Los instrumentos salen de los objetivos. Cada objetivo me dio una categoría; desde el marco teórico la desagregué en subcategorías y en indicadores, y cada indicador se convirtió en un ítem de los tres instrumentos. Es lo que Yuni y Urbano llaman operacionalización.",
+        "Ejemplo: objetivo de describir las estrategias → categoría Estrategias → subcategoría formación docente → indicador «fomenta la capacitación». Ese indicador está en la entrevista (pregunta 5), en la encuesta (ítem 5) y en la guía documental. Los tres preguntan por lo mismo desde fuentes distintas, y eso es lo que permite triangular.",
+        "DESPUÉS DEL CAMPO, reduje los datos en tres pasos: codifiqué cada fragmento según la categoría y quién lo dice; reduje los 4 bloques a 3 categorías, porque dificultades y oportunidades aparecían juntas; y ordené todo en dos matrices, que están en los anexos.",
+        "Así quedaron 3 categorías alineadas con los objetivos y 10 subcategorías, algunas previstas y otras emergentes, como «Decisiones situadas» (Cisterna).",
+        "[No abrir los enlaces durante la exposición: quedan como respaldo si el tribunal pregunta.]",
+        "[Si preguntan por Atlas.ti] Fue un apoyo para armar los instrumentos: le cargué el problema, los objetivos y el marco teórico y me propuso conceptos y preguntas. Yo las revisé, descarté y ajusté. Las decisiones fueron mías.",
+        "[Si preguntan por las categorías emergentes] Decisiones situadas no estaba prevista: surgió de los datos. Las cuatro fuentes coinciden: la directora busca proyectos sostenibles, la vicedirectora prioriza lo posible con los recursos reales, el 53 % de los docentes dice que los proyectos se eligen según los recursos y el Plan de Mejora parte del diagnóstico de la escuela. Leído desde Bolívar: la dirección planifica de manera situada.",
       ],
       teoria: [
         { autor: "Yuni y Urbano", idea: "La operacionalización es el pasaje del concepto teórico al referente empírico y es requisito para construir los instrumentos." },
@@ -180,15 +176,14 @@ const SLIDES = [
     tipo: "triangulacion",
     seccion: "Análisis · Triangulación",
     titulo: "Triangular para interpretar",
-    min: 3,
+    min: 1.5,
     notas: {
       guion: [
-        "La triangulación pone en diálogo tres vértices: la teoría (el marco teórico), la información empírica (lo que dicen las directivas y los docentes y lo que registran los documentos) y los instrumentos de recolección (entrevistas, encuesta y análisis documental).",
-        "Las flechas muestran el circuito: la teoría orienta la construcción de los instrumentos; los instrumentos recogen la información empírica; y esa información se lee desde la teoría.",
-        "En el centro está la interpretación: leo los datos a la luz de la teoría y contrasto lo que aporta cada instrumento.",
-        "Así aparecen coincidencias, diferencias y tensiones. Ejemplo: el discurso directivo y la mirada docente coinciden en que las decisiones sobre TIC son acuerdos institucionales, no imposiciones.",
-        "Es triangulación de fuentes (directivas, docentes, documentos), metodológica (tres instrumentos) y teórica (lectura desde el marco).",
-        "[Mostrar en la app: Categoría Estrategias → tabla «Cruce de fuentes por subcategoría»]",
+        "[Breve: 1 a 2 minutos.] ¿Cómo puse en relación las fuentes? Trabajé subcategoría por subcategoría, sobre las matrices de los anexos.",
+        "Primero, entre fuentes: para cada subcategoría comparé lo que dijo la directora, lo que dijo la vicedirectora, lo que respondieron los docentes en la encuesta y lo que registran los documentos.",
+        "Segundo, marqué coincidencias y tensiones. Por ejemplo, directivas y docentes coinciden en que las decisiones sobre TIC son acuerdos institucionales, no imposiciones; y aparece una tensión entre la voluntad de la gestión y la escasez de recursos.",
+        "Tercero, interpreté esas coincidencias y tensiones a la luz del marco teórico. Esa lectura es la que presento en los hallazgos.",
+        "Es triangulación de fuentes, metodológica (tres instrumentos) y teórica (Cisterna, 2005).",
       ],
       teoria: [
         { autor: "Cisterna (2005)", idea: "La triangulación entre fuentes y con el marco teórico es un proceso de validación del conocimiento cualitativo." },
@@ -204,9 +199,9 @@ const SLIDES = [
     tipo: "hallazgo",
     seccion: "Hallazgos · Objetivo general",
     num: "Hallazgo 1",
-    titulo: "Promover es más que implementar",
+    titulo: "Promover es más que incorporar",
     foto: "cierre-09.jpg",
-    min: 3,
+    min: 3.5,
     puntos: [
       "La gestión media entre lo material y lo pedagógico.",
       "Decide de modo situado: lo viable y sostenible.",
@@ -220,7 +215,7 @@ const SLIDES = [
     notas: {
       guion: [
         "Responde al objetivo general: el rol de la gestión directiva.",
-        "Promover no es implementar recursos: la gestión une lo material (equipos, conectividad) con lo pedagógico (acompañar, formar, decidir).",
+        "Promover no es solo incorporar recursos: la gestión une lo material (equipos, conectividad) con lo pedagógico (acompañar, formar, decidir).",
         "«Este resultado puede leerse a la luz de Bolívar (2012), para quien liderar es crear condiciones para la mejora; y de Area Moreira (2021): sin proyecto institucional, el uso de la tecnología queda fragmentado.»",
         "No leer la cita entera: comentarla.",
       ],
@@ -237,7 +232,7 @@ const SLIDES = [
     num: "Hallazgo 2",
     titulo: "Acompañar, organizar y colaborar",
     foto: "cierre-07.jpg",
-    min: 3,
+    min: 3.5,
     puntos: [
       "Acompañamiento gradual y dispositivos compartidos.",
       "El trabajo entre pares hace circular los saberes.",
@@ -268,7 +263,7 @@ const SLIDES = [
     num: "Hallazgo 3",
     titulo: "Dificultades y oportunidades, entrelazadas",
     grafico: true,
-    min: 3.5,
+    min: 4,
     puntos: [
       "Equipos escasos, conectividad inestable, poco tiempo.",
       "Respuesta: priorizar lo viable, compartir y reutilizar.",
@@ -296,14 +291,17 @@ const SLIDES = [
   {
     tipo: "conclusion",
     seccion: "Conclusiones",
-    titulo: "Resiliencia institucional",
+    titulo: "La gestión directiva, en el centro",
     foto: "cierre-13.jpg",
-    min: 3,
+    min: 4,
     notas: {
       guion: [
-        "La gestión directiva construye respuestas frente a la incertidumbre y la escasez, movilizando recursos, saberes y capacidades de la comunidad.",
-        "Esa resiliencia institucional es una fortaleza, pero no debe naturalizar las desigualdades ni sustituir las responsabilidades del Estado.",
-        "Líneas de acción: fortalecer el PEI como marco para las TIC, redes entre equipos de gestión, alianzas y políticas públicas de infraestructura y formación.",
+        "Vuelvo al eje de la investigación: el rol de la gestión directiva en la promoción de las TIC. Recupero los hallazgos objetivo por objetivo.",
+        "Objetivo general: la gestión directiva media entre lo material y lo pedagógico y decide de manera situada. Por eso sostengo que promover es más que incorporar: es construir el sentido de la tecnología dentro del proyecto escolar.",
+        "Objetivo específico 1: sus estrategias son acompañar de manera gradual, organizar los recursos compartidos y promover el trabajo entre pares.",
+        "Objetivos específicos 2 y 3: frente a la escasez de equipos, la conectividad inestable y la falta de tiempo, la gestión prioriza lo viable y convierte esos obstáculos en oportunidades de colaboración.",
+        "Esa capacidad de la gestión es una forma de resiliencia institucional: una fortaleza, pero que no debe naturalizar las desigualdades ni sustituir las responsabilidades del Estado.",
+        "Aportes para la gestión, que surgen del caso y no pretenden generalizarse: fortalecer el PEI como marco para las TIC, redes entre equipos de gestión, alianzas y políticas públicas de infraestructura y formación.",
         "Alcances: es un estudio de caso, no generaliza, pero permite comprender en profundidad y pensar otras escuelas. Líneas futuras: la mirada de estudiantes y familias y la sostenibilidad en el tiempo.",
         "Benedetti (como en el informe): «cuando creíamos tener todas las respuestas, de pronto nos cambiaron todas las preguntas».",
       ],
@@ -608,9 +606,9 @@ function Triangulacion({ s }) {
           ))}
           <R d={2.35}>
             <div style={{ background: C.tinta, borderRadius: 20, padding: "16px 24px" }}>
-              <p style={{ fontFamily: SERIF, fontSize: 26, fontWeight: 600, color: "#F3B27A" }}>Interpretación</p>
+              <p style={{ fontFamily: SERIF, fontSize: 26, fontWeight: 600, color: "#F3B27A" }}>Cómo lo hice</p>
               <p style={{ fontFamily: SANS, fontSize: 19, lineHeight: 1.45, color: "#F1ECE2", marginTop: 4 }}>
-                <b>Coincidencias:</b> las decisiones sobre TIC se viven como acuerdos, no como imposiciones. <b>Tensiones:</b> la voluntad de la gestión frente a la escasez.
+                Por subcategoría, en las matrices: <b>1</b> comparé directivas, docentes y documentos · <b>2</b> marqué coincidencias y tensiones · <b>3</b> las interpreté desde el marco teórico.
               </p>
             </div>
           </R>
@@ -718,9 +716,9 @@ function Objetivos() {
 
 function Metodo() {
   const datos = [
-    ["Enfoque", "Cualitativo, con datos de encuesta"],
-    ["Estrategia", "Estudio de caso"],
-    ["Alcance", "Exploratorio-descriptivo · 2025"],
+    ["Enfoque", "Cualitativo, con apoyo de datos cuantitativos descriptivos"],
+    ["Estrategia", "Estudio de caso · corte transversal (2025)"],
+    ["Alcance", "Exploratorio-descriptivo"],
     ["Unidad de análisis", "La gestión directiva de la Escuela"],
     ["Muestreo", "Intencional (Yuni y Urbano, 2020)"],
   ];
@@ -788,14 +786,14 @@ function Operacionalizacion({ s }) {
     ["Indicador", "Fomenta la capacitación", C.azul],
   ];
   const instrumentos = [
-    ["Entrevista · pregunta 5", "«¿Cómo organizan los tiempos y recursos para que los docentes puedan formarse en el uso de estas tecnologías?»", C.naranja, "/instrumentos/entrevista", "Ver guía de entrevista"],
-    ["Encuesta · ítem 5 (escala 1 a 5)", "«El equipo directivo fomenta la capacitación docente en el uso de TIC.»", C.verde, "/instrumentos/encuesta", "Ver guía de encuesta"],
-    ["Análisis documental", "Actas y proyectos: identificar decisiones y estrategias del equipo directivo respecto de las TIC.", C.azul, "/instrumentos/documental", "Ver guía de análisis documental"],
+    ["Entrevista · pregunta 5", "¿Cómo organizan tiempos y recursos para la formación docente?", C.naranja, "/instrumentos/entrevista", "Ver guía de entrevista"],
+    ["Encuesta · ítem 5 (1 a 5)", "«El equipo directivo fomenta la capacitación en TIC.»", C.verde, "/instrumentos/encuesta", "Ver guía de encuesta"],
+    ["Análisis documental", "Decisiones del equipo directivo sobre TIC en actas y proyectos.", C.azul, "/instrumentos/documental", "Ver guía de análisis documental"],
   ];
   const red = [
-    ["1 · Codificar", "Cada cita, respuesta y documento con un código: ROL · EST · DES + DIRE · VICE · DOCE", C.verde],
-    ["2 · Reducir", "4 bloques → 3 categorías: Dificultades y Oportunidades se reagrupan en una sola", C.azul],
-    ["3 · Ordenar", "2 matrices en los anexos: Entrevistas y encuestas · Análisis documental", C.naranja],
+    ["1 · Codificar", "Categoría + quién lo dice", C.verde],
+    ["2 · Reducir", "4 bloques → 3 categorías", C.azul],
+    ["3 · Ordenar", "2 matrices en los anexos", C.naranja],
   ];
   const rotulo = (txt, color, extra = {}) => (
     <p style={{ fontFamily: SANS, fontSize: 17, letterSpacing: "0.2em", textTransform: "uppercase", color, fontWeight: 700, ...extra }}>{txt}</p>
@@ -825,7 +823,7 @@ function Operacionalizacion({ s }) {
       </div>
       <R d={1.0} a="d-fade">
         <p style={{ fontFamily: SANS, fontSize: 19, color: C.suave, marginTop: 14 }}>
-          <span style={{ color: C.naranja, fontWeight: 700 }}>↓</span> El indicador se convierte en un ítem de cada instrumento: los tres preguntan por lo mismo desde distintas fuentes
+          <span style={{ color: C.naranja, fontWeight: 700 }}>↓</span> Un mismo indicador, en los tres instrumentos
         </p>
       </R>
       <div className="grid grid-cols-3" style={{ gap: 20, marginTop: 10 }}>
@@ -835,10 +833,10 @@ function Operacionalizacion({ s }) {
               href={href}
               onClick={(ev) => abrirEvidencia(ev, href, navigate)}
               className="flex flex-col transition hover:-translate-y-0.5"
-              style={{ background: C.tinta, borderRadius: 18, padding: "14px 22px", height: 160, boxShadow: "0 10px 30px rgba(23,33,59,.12)", borderTop: `6px solid ${c}`, textDecoration: "none" }}
+              style={{ background: C.tinta, borderRadius: 18, padding: "14px 22px", height: 128, boxShadow: "0 10px 30px rgba(23,33,59,.12)", borderTop: `6px solid ${c}`, textDecoration: "none" }}
             >
               <p style={{ fontFamily: SANS, fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase", fontWeight: 700, color: "#F3B27A" }}>{t}</p>
-              <p style={{ fontFamily: SERIF, fontSize: 21, lineHeight: 1.3, color: "#F7F3EA", marginTop: 6 }}>{d}</p>
+              <p style={{ fontFamily: SERIF, fontSize: 22, lineHeight: 1.3, color: "#F7F3EA", marginTop: 6 }}>{d}</p>
               <p style={{ fontFamily: SANS, fontSize: 16, fontWeight: 700, color: "#9FE0D3", marginTop: "auto" }}>◉ {ver} ↗</p>
             </a>
           </R>
@@ -855,9 +853,9 @@ function Operacionalizacion({ s }) {
       <div className="grid grid-cols-3" style={{ gap: 20, marginTop: 10 }}>
         {red.map(([t, d, c], k) => (
           <R key={t} d={1.8 + k * 0.15} a="d-left">
-            <div style={{ background: "#fff", borderRadius: 18, padding: "12px 22px", height: 104, boxShadow: "0 8px 24px rgba(23,33,59,.07)", borderLeft: `8px solid ${c}` }}>
+            <div style={{ background: "#fff", borderRadius: 18, padding: "12px 22px", height: 84, boxShadow: "0 8px 24px rgba(23,33,59,.07)", borderLeft: `8px solid ${c}` }}>
               <p style={{ fontFamily: SERIF, fontSize: 24, fontWeight: 600, color: c }}>{t}</p>
-              <p style={{ fontFamily: SANS, fontSize: 18, lineHeight: 1.3, color: C.tinta, marginTop: 2 }}>{d}</p>
+              <p style={{ fontFamily: SANS, fontSize: 20, lineHeight: 1.3, color: C.tinta, marginTop: 2 }}>{d}</p>
             </div>
           </R>
         ))}
@@ -973,41 +971,51 @@ function Hallazgo({ s }) {
 }
 
 function Conclusion({ s }) {
+  const sombra = "0 2px 14px rgba(0,0,0,.55)";
+  const ejes = [
+    ["Objetivo general · Rol", "Media entre lo material y lo pedagógico y decide de manera situada: promover es más que incorporar.", "#F3B27A"],
+    ["Específico 1 · Estrategias", "Acompaña de forma gradual, organiza los recursos compartidos y promueve el trabajo entre pares.", "#9FE0D3"],
+    ["Específicos 2 y 3 · Desafíos y oportunidades", "Ante la escasez, prioriza lo viable y convierte los obstáculos en oportunidades de colaboración.", "#A9C1F0"],
+  ];
   return (
     <>
-      <Foto src={s.foto} style={{ inset: 0 }} oscuro={0.7} />
-      <div className="absolute" style={{ left: 110, top: 90, width: 1380 }}>
+      <Foto src={s.foto} style={{ inset: 0 }} oscuro={0.82} />
+      <div className="absolute inset-0" style={{ background: "linear-gradient(90deg, rgba(12,16,30,.55), rgba(12,16,30,.15))" }} />
+      <div className="absolute" style={{ left: 110, top: 80, width: 1380, textShadow: sombra }}>
         <Kicker color="#F3B27A">Conclusiones</Kicker>
-        <Titulo size={104} color="#fff" d={0.25} style={{ marginTop: 26 }}>
-          Resiliencia <span style={{ color: "#F3B27A", fontStyle: "italic" }}>institucional</span>
+        <Titulo size={78} color="#fff" d={0.25} style={{ marginTop: 22 }}>
+          La gestión directiva, <span style={{ color: "#F3B27A", fontStyle: "italic" }}>en el centro</span>
         </Titulo>
-        <R d={0.6}>
-          <p style={{ fontFamily: SERIF, fontSize: 34, lineHeight: 1.4, color: "#F1ECE2", marginTop: 26, maxWidth: 1180 }}>
-            La capacidad de adaptarse, buscar recursos, compartir conocimientos y sostener proyectos… sin naturalizar las desigualdades que la hacen necesaria.
-          </p>
-        </R>
-        <div className="grid grid-cols-4" style={{ gap: 22, marginTop: 44 }}>
-          {[
-            ["Fortalecer el PEI", "como marco común para integrar las TIC"],
-            ["Redes entre escuelas", "intercambio entre equipos de gestión"],
-            ["Alianzas", "con institutos, universidades y organizaciones"],
-            ["Políticas públicas", "infraestructura, conectividad y formación"],
-          ].map(([t, d], k) => (
-            <R key={t} d={1.0 + k * 0.15} a="d-pop">
-              <div style={{ background: "rgba(255,255,255,.1)", border: "1.5px solid rgba(255,255,255,.25)", borderRadius: 22, padding: "20px 24px", height: 160, backdropFilter: "blur(6px)" }}>
-                <p style={{ fontFamily: SERIF, fontSize: 27, fontWeight: 600, color: "#fff" }}>{t}</p>
-                <p style={{ fontFamily: SANS, fontSize: 20, lineHeight: 1.4, color: "#E4DDD0", marginTop: 8 }}>{d}</p>
+        <div className="grid grid-cols-3" style={{ gap: 22, marginTop: 30 }}>
+          {ejes.map(([t, d, c], k) => (
+            <R key={t} d={0.6 + k * 0.18} a="d-pop">
+              <div style={{ background: "rgba(12,16,30,.72)", borderTop: `6px solid ${c}`, borderRadius: 22, padding: "20px 24px", height: 208, textShadow: "none" }}>
+                <p style={{ fontFamily: SANS, fontSize: 16, letterSpacing: "0.14em", textTransform: "uppercase", fontWeight: 700, color: c }}>{t}</p>
+                <p style={{ fontFamily: SERIF, fontSize: 26, lineHeight: 1.35, color: "#fff", marginTop: 10 }}>{d}</p>
               </div>
             </R>
           ))}
         </div>
+        <R d={1.25}>
+          <p style={{ fontFamily: SERIF, fontSize: 28, lineHeight: 1.4, color: "#fff", marginTop: 28, maxWidth: 1240 }}>
+            <b style={{ color: "#F3B27A", fontStyle: "italic" }}>Resiliencia institucional:</b> una fortaleza de la gestión, sin naturalizar las desigualdades que la hacen necesaria.
+          </p>
+        </R>
+        <R d={1.5}>
+          <div className="flex items-center flex-wrap" style={{ gap: 12, marginTop: 22 }}>
+            <span style={{ fontFamily: SANS, fontSize: 16, fontWeight: 700, color: "#F3B27A", letterSpacing: "0.14em", textTransform: "uppercase", marginRight: 6 }}>Aportes para la gestión</span>
+            {["Fortalecer el PEI", "Redes entre escuelas", "Alianzas", "Políticas públicas"].map((t) => (
+              <span key={t} style={{ fontFamily: SANS, fontSize: 20, fontWeight: 600, color: "#fff", background: "rgba(12,16,30,.72)", border: "1.5px solid rgba(255,255,255,.35)", borderRadius: 999, padding: "7px 18px", textShadow: "none" }}>{t}</span>
+            ))}
+          </div>
+        </R>
         <R d={1.8}>
-          <div className="flex" style={{ gap: 40, marginTop: 40, borderTop: "1.5px solid rgba(255,255,255,.22)", paddingTop: 22 }}>
+          <div className="flex" style={{ gap: 40, marginTop: 30, borderTop: "1.5px solid rgba(255,255,255,.3)", paddingTop: 20 }}>
             {[
               ["Alcance", "Estudio de caso: comprende en profundidad, no generaliza."],
               ["Líneas futuras", "La mirada de estudiantes y familias · la sostenibilidad en el tiempo."],
             ].map(([t, d]) => (
-              <p key={t} style={{ flex: 1, fontFamily: SANS, fontSize: 21, lineHeight: 1.4, color: "#E4DDD0" }}>
+              <p key={t} style={{ flex: 1, fontFamily: SANS, fontSize: 21, lineHeight: 1.4, color: "#fff" }}>
                 <b style={{ color: "#F3B27A", letterSpacing: "0.14em", textTransform: "uppercase", fontSize: 16, display: "block" }}>{t}</b>
                 {d}
               </p>
