@@ -182,7 +182,7 @@ const SLIDES = [
         "[Breve: 1 a 2 minutos.] ¿Cómo puse en relación las fuentes? Trabajé subcategoría por subcategoría, sobre las matrices de los anexos.",
         "Primero, entre fuentes: para cada subcategoría comparé lo que dijo la directora, lo que dijo la vicedirectora, lo que respondieron los docentes en la encuesta y lo que registran los documentos.",
         "Segundo, marqué coincidencias y tensiones. Por ejemplo, directivas y docentes coinciden en que las decisiones sobre TIC son acuerdos institucionales, no imposiciones; y aparece una tensión entre la voluntad de la gestión y la escasez de recursos.",
-        "Tercero, interpreté esas coincidencias y tensiones a la luz del marco teórico. Esa lectura es la que presento en los hallazgos.",
+        "Tercero, interpreté esas coincidencias y tensiones a la luz del marco teórico y de los antecedentes: relacioné algunos hallazgos con resultados de investigaciones previas (por ejemplo, Chachagua 2019 sobre las desigualdades de acceso en Salta). Esa lectura es la que presento en los hallazgos.",
         "Es triangulación de fuentes, metodológica (tres instrumentos) y teórica (Cisterna, 2005).",
       ],
       teoria: [
@@ -302,7 +302,7 @@ const SLIDES = [
         "Objetivos específicos 2 y 3: frente a la escasez de equipos, la conectividad inestable y la falta de tiempo, la gestión prioriza lo viable y convierte esos obstáculos en oportunidades de colaboración.",
         "Esa capacidad de la gestión es una forma de resiliencia institucional: una fortaleza, pero que no debe naturalizar las desigualdades ni sustituir las responsabilidades del Estado.",
         "Aportes para la gestión, que surgen del caso y no pretenden generalizarse: fortalecer el PEI como marco para las TIC, redes entre equipos de gestión, alianzas y políticas públicas de infraestructura y formación.",
-        "Alcances: es un estudio de caso, no generaliza, pero permite comprender en profundidad y pensar otras escuelas. Líneas futuras: la mirada de estudiantes y familias y la sostenibilidad en el tiempo.",
+        "Líneas futuras: la mirada de estudiantes y familias y la sostenibilidad en el tiempo.",
         "Benedetti (como en el informe): «cuando creíamos tener todas las respuestas, de pronto nos cambiaron todas las preguntas».",
       ],
       teoria: [
@@ -572,7 +572,7 @@ function Triangulacion({ s }) {
     );
   };
   const cards = [
-    ["Teoría", "Marco teórico: gestión y liderazgo · TIC y pedagogía · desigualdad y transformación digital.", C.naranja],
+    ["Teoría y antecedentes", "Marco teórico: gestión y liderazgo · TIC y pedagogía · desigualdad y transformación digital. Antecedentes: resultados de investigaciones previas.", C.naranja],
     ["Información empírica", "Lo que dicen directivas y docentes y lo que registran los documentos de la escuela.", C.verde],
     ["Instrumentos", "Entrevistas · encuesta · análisis documental, con los mismos 4 bloques.", C.azul],
   ];
@@ -591,7 +591,7 @@ function Triangulacion({ s }) {
             <text x="400" y="392" textAnchor="middle" style={{ fontFamily: SERIF, fontSize: 32, fontWeight: 600, fill: "#F3B27A" }}>Interpretación</text>
             <text x="400" y="428" textAnchor="middle" style={{ fontFamily: SANS, fontSize: 21, fill: "#E4DDD0" }}>del caso</text>
           </g>
-          {nodo(A, C.naranja, "Teoría", "Marco teórico", 1.0, "tri-a", { tipo: "libro" })}
+          {nodo(A, C.naranja, "Teoría", "Marco teórico y antecedentes", 1.0, "tri-a", { tipo: "libro" })}
           {nodo(B, C.verde, "Información empírica", "Datos del campo", 1.15, "tri-b", { foto: `${DEF}/esc-16.jpg` })}
           {nodo(D, C.azul, "Instrumentos", "De recolección de datos", 1.3, "tri-c", { tipo: "planilla" })}
         </svg>
@@ -608,7 +608,7 @@ function Triangulacion({ s }) {
             <div style={{ background: C.tinta, borderRadius: 20, padding: "16px 24px" }}>
               <p style={{ fontFamily: SERIF, fontSize: 26, fontWeight: 600, color: "#F3B27A" }}>Cómo lo hice</p>
               <p style={{ fontFamily: SANS, fontSize: 19, lineHeight: 1.45, color: "#F1ECE2", marginTop: 4 }}>
-                Por subcategoría, en las matrices: <b>1</b> comparé directivas, docentes y documentos · <b>2</b> marqué coincidencias y tensiones · <b>3</b> las interpreté desde el marco teórico.
+                Por subcategoría, en las matrices: <b>1</b> comparé directivas, docentes y documentos · <b>2</b> marqué coincidencias y tensiones · <b>3</b> las interpreté desde el marco teórico y los antecedentes.
               </p>
             </div>
           </R>
@@ -1012,7 +1012,6 @@ function Conclusion({ s }) {
         <R d={1.8}>
           <div className="flex" style={{ gap: 40, marginTop: 30, borderTop: "1.5px solid rgba(255,255,255,.3)", paddingTop: 20 }}>
             {[
-              ["Alcance", "Estudio de caso: comprende en profundidad, no generaliza."],
               ["Líneas futuras", "La mirada de estudiantes y familias · la sostenibilidad en el tiempo."],
             ].map(([t, d]) => (
               <p key={t} style={{ flex: 1, fontFamily: SANS, fontSize: 21, lineHeight: 1.4, color: "#fff" }}>
