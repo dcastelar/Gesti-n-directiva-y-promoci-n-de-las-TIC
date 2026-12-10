@@ -297,83 +297,6 @@
           "hallazgo": null
         },
         {
-          "id": "gestion-de-recursos-en-contextos-de-escasez",
-          "subcategoria": "Gestión de recursos en contextos de escasez",
-          "pregunta": "¿Qué estrategias desarrolla la gestión directiva para incorporar las TIC en la institución?",
-          "capitulo": "3",
-          "seccion": "Gestión estratégica de recursos tecnológicos en contextos de escasez",
-          "definicion_teorica": "Van Dijk (2016) advierte que la falta de infraestructura es una dificultad recurrente en los procesos de transformación digital, particularmente en instituciones públicas; sin embargo, también señala que las decisiones estratégicas de la gestión pueden mitigar estas limitaciones. Vivancos (2013), para quien la innovación suele emerger de la necesidad y la cooperación. No obstante, este esfuerzo revela tensiones profundas. Hargreaves (2003): Cuando las demandas de innovación recaen de manera sostenida sobre el esfuerzo individual de los docentes, existe el riesgo de que la mejora educativa se apoye excesivamente en el compromiso personal, sin generar condiciones organizacionales que la sostengan en el tiempo (p. 52). Desde el enfoque desarrollado por Imbernón: La formación docente en la actualidad debe comprenderse como un proceso permanente, ya que los cambios sociales, culturales y tecnológicos obligan a repensar continuamente las competencias profesionales necesarias para enseñar en contextos inciertos y cambiantes. (Imbernón, 2017, p. 39). Tenti Fanfani (2005), al reconocer que los contextos de escasez pueden convertirse en escenarios de creatividad y compromiso colectivo, donde la comunidad educativa asume un rol activo en la búsqueda de soluciones Sánchez Serrano (2020) destaca que el uso de WhatsApp en la gestión educativa no constituye solo una solución técnica ante la emergencia, sino una estrategia de proximidad que permite reducir la brecha de comunicación y democratizar el flujo de información. , Fanfani (2015) sostiene que la escuela actual debe trascender lo estrictamente pedagógico para constituirse en un nodo de servicios y derechos, donde la tecnología actúa como un soporte fundamental para la inclusión ciudadana. Krichesky (2015), la capacidad de una institución para redefinir sus prácticas organizacionales con recursos limitados es un indicador de mejora escolar",
-          "entrevistas": [
-            {
-              "actor": "Directora",
-              "extracto": "Logramos adquirir un proyector gracias al aporte conjunto de la cooperadora escolar y del Fondo Escolar, un esfuerzo colectivo que refleja el compromiso de la comunidad educativa por mejorar los recursos tecnológicos disponibles y fortalecer las condiciones para la enseñanza con apoyo digital",
-              "codigo": "ESTDIRE3",
-              "fuente": "Entrevista a Directora, párr. 30"
-            },
-            {
-              "actor": "Directora",
-              "extracto": "La adquisición de parlantes potenciados y micrófonos, fundamentales para que las producciones audiovisuales y los podcasts realizados por los estudiantes puedan ser socializados en los actos escolares y jornadas comunitarias",
-              "codigo": "ESTDIRE4",
-              "fuente": "Entrevista a Directora, párr. 34"
-            },
-            {
-              "actor": "Directora",
-              "extracto": "Muchos docentes arman grupos de WhatsApp con las familias para poder comunicarse mejor, avisar sobre actividades, enviar materiales y acompañar a los chicos, porque sabemos que para muchos padres es el único medio que tienen para estar en contacto con la escuela",
-              "codigo": "ESTDIRE5",
-              "fuente": "Entrevista a directora, párr.38"
-            },
-            {
-              "actor": "Vicedirectora",
-              "extracto": "A veces recurrimos a nuestros propios celulares o notebooks para poder trabajar, ya que los equipos disponibles en la escuela son antiguos y presentan limitaciones; de esta manera, buscamos garantizar la continuidad de las actividades y aprovechar los recursos personales disponibles",
-              "codigo": "ESTVICE6",
-              "fuente": "Entrevista a vicedirectora, párr. 40"
-            },
-            {
-              "actor": "Vicedirectora",
-              "extracto": "Que algunos docentes han sido víctimas de robos de sus pertenencias tecnológicas mientras aguardaban el transporte público, así como de episodios de vandalización y daños en vehículos particulares utilizados para el traslado hacia la institución, lo que ha derivado en la pérdida de dispositivos fundamentales para el desarrollo de las actividades pedagógicas",
-              "codigo": "ESTVICE7",
-              "fuente": "Entrevista a vicedirectora, párr. 44"
-            },
-            {
-              "actor": "Vicedirectora",
-              "extracto": "La escuela también sufrió robos y destrozos; se llevaron materiales y rompieron equipamiento que usábamos para trabajar con los chicos, lo que nos obliga a reorganizar todo el tiempo y a volver a empezar con muy pocos recursos",
-              "codigo": "ESTVICE8",
-              "fuente": "Entrevista a vicedirectora, párr. 48"
-            },
-            {
-              "actor": "Vicedirectora",
-              "extracto": "Sí usamos herramientas tecnológicas como la inteligencia artificial para redactar proyectos institucionales; por ejemplo, el de normas de convivencia. La inteligencia artificial ayudó a estructurar ideas, y luego adaptamos el contenido al contexto escolar. Actualmente, estamos actualizando el PEI con ese apoyo",
-              "codigo": "ESTVICE9",
-              "fuente": "Entrevista a la vicedirectora, párr. 52"
-            },
-            {
-              "actor": "Vicedirectora",
-              "extracto": "Pudimos comprar dos equipos y hoy contamos con dos personas administrativas que imprimen libretas digitales y certificados de escolaridad, algo muy necesario para los pases estudiantiles, ayudas sociales y hasta para oportunidades laborales de las familias",
-              "codigo": "ESTVICE10",
-              "fuente": "Entrevista a vicedirectora, párr. 54"
-            }
-          ],
-          "encuesta": [],
-          "evidencias_adicionales": [],
-          "documentos": [
-            {
-              "nombre": "PEI - Proyecto Educativo Institucional (2015)"
-            }
-          ],
-          "teoria": [
-            "Van Dijk (2016)",
-            "Vivancos (2013)",
-            "Hargreaves (2003)",
-            "Imbernón (2017)",
-            "Tenti Fanfani (2005)",
-            "Sánchez Serrano (2020)",
-            "Fanfani (2015)",
-            "Krichesky (2015)"
-          ],
-          "interpretacion": "El uso de tecnologías digitales en contextos de escasez adquiere un sentido pedagógico y ético profundamente significativo, en tanto se orienta a ampliar los horizontes culturales, cognitivos y formativos de los estudiantes, especialmente de aquellos que no acceden a estos recursos fuera del ámbito escolar. Lejos de concebirse como un complemento accesorio, la mediación tecnológica se configura como una herramienta clave para la construcción de igualdad de oportunidades y para el ejercicio efectivo del derecho a la educación en contextos socialmente desiguales. La institución no se limita a administrar la escasez, sino que despliega una estrategia de autogestión solidaria. Esta se traduce en una red de corresponsabilidad que incluye la reutilización de dispositivos, la tutoría entre pares y la articulación con la comunidad. Este enfoque permite disputar los sentidos estigmatizantes sobre el contexto social: la comunidad no se define por la vulnerabilidad, sino por su capacidad de organización colectiva. En esta trama, la escuela emerge como un nodo de resistencia donde actores externos e internos aportan recursos y tiempo, legitimando a la institución como un espacio de construcción de futuro",
-          "hallazgo": null
-        },
-        {
           "id": "uso-de-las-tic-hacia-la-gestion-institucional",
           "subcategoria": "Uso de las TIC hacia la gestión institucional",
           "pregunta": "¿Qué estrategias desarrolla la gestión directiva para incorporar las TIC en la institución?",
@@ -760,42 +683,6 @@
         "Krichesky y Murillo (2018)"
       ],
       "interpretacion": "Gestión institucional basada en la empatía y el aprendizaje compartido, donde el acompañamiento se convierte en un proceso de andamiaje profesional La escuela se constituye como una comunidad que aprende y adapta recursos de manera situada. Incluso frente a las limitaciones materiales observadas, el equipo despliega una capacidad de adaptación creativa que permite sostener la continuidad pedagógica, transformando las carencias en oportunidades para la innovación colectiva"
-    },
-    {
-      "unidad_id": "gestion-de-recursos-en-contextos-de-escasez",
-      "categoria_id": 3,
-      "subcategoria": "Gestión de recursos en contextos de escasez",
-      "fuentes": [
-        "Teoría",
-        "Directora",
-        "Vicedirectora",
-        "Documentos"
-      ],
-      "entrevistas": [
-        "ESTDIRE3",
-        "ESTDIRE4",
-        "ESTDIRE5",
-        "ESTVICE6",
-        "ESTVICE7",
-        "ESTVICE8",
-        "ESTVICE9",
-        "ESTVICE10"
-      ],
-      "encuestas": [],
-      "documentos": [
-        "PEI - Proyecto Educativo Institucional (2015)"
-      ],
-      "teoria": [
-        "Van Dijk (2016)",
-        "Vivancos (2013)",
-        "Hargreaves (2003)",
-        "Imbernón (2017)",
-        "Tenti Fanfani (2005)",
-        "Sánchez Serrano (2020)",
-        "Fanfani (2015)",
-        "Krichesky (2015)"
-      ],
-      "interpretacion": "El uso de tecnologías digitales en contextos de escasez adquiere un sentido pedagógico y ético profundamente significativo, en tanto se orienta a ampliar los horizontes culturales, cognitivos y formativos de los estudiantes, especialmente de aquellos que no acceden a estos recursos fuera del ámbito escolar. Lejos de concebirse como un complemento accesorio, la mediación tecnológica se configura como una herramienta clave para la construcción de igualdad de oportunidades y para el ejercicio efectivo del derecho a la educación en contextos socialmente desiguales. La institución no se limita a administrar la escasez, sino que despliega una estrategia de autogestión solidaria. Esta se traduce en una red de corresponsabilidad que incluye la reutilización de dispositivos, la tutoría entre pares y la articulación con la comunidad. Este enfoque permite disputar los sentidos estigmatizantes sobre el contexto social: la comunidad no se define por la vulnerabilidad, sino por su capacidad de organización colectiva. En esta trama, la escuela emerge como un nodo de resistencia donde actores externos e internos aportan recursos y tiempo, legitimando a la institución como un espacio de construcción de futuro"
     },
     {
       "unidad_id": "uso-de-las-tic-hacia-la-gestion-institucional",

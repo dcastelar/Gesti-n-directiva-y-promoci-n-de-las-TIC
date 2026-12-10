@@ -156,7 +156,7 @@ const SLIDES = [
         "ANTES DEL CAMPO. Los instrumentos salen de los objetivos. Cada objetivo me dio una categoría; desde el marco teórico la desagregué en subcategorías y en indicadores, y cada indicador se convirtió en un ítem de los tres instrumentos. Es lo que Yuni y Urbano llaman operacionalización.",
         "Ejemplo: objetivo de describir las estrategias → categoría Estrategias → subcategoría formación docente → indicador «fomenta la capacitación». Ese indicador está en la entrevista (pregunta 5), en la encuesta (ítem 5) y en la guía documental. Los tres preguntan por lo mismo desde fuentes distintas, y eso es lo que permite triangular.",
         "DESPUÉS DEL CAMPO, reduje los datos en tres pasos: codifiqué cada fragmento según la categoría y quién lo dice; reduje los 4 bloques a 3 categorías, porque dificultades y oportunidades aparecían juntas; y ordené todo en dos matrices, que están en los anexos.",
-        "Así quedaron 3 categorías alineadas con los objetivos y 10 subcategorías, algunas previstas y otras emergentes, como «Decisiones situadas» (Cisterna).",
+        "Así quedaron 3 categorías alineadas con los objetivos y 9 subcategorías, algunas previstas y otras emergentes, como «Decisiones situadas» (Cisterna).",
         "[No abrir los enlaces durante la exposición: quedan como respaldo si el tribunal pregunta.]",
         "[Si preguntan por Atlas.ti] Fue un apoyo para armar los instrumentos: le cargué el problema, los objetivos y el marco teórico y me propuso conceptos y preguntas. Yo las revisé, descarté y ajusté. Las decisiones fueron mías.",
         "[Si preguntan por las categorías emergentes] Decisiones situadas no estaba prevista: surgió de los datos. Las cuatro fuentes coinciden: la directora busca proyectos sostenibles, la vicedirectora prioriza lo posible con los recursos reales, el 53 % de los docentes dice que los proyectos se eligen según los recursos y el Plan de Mejora parte del diagnóstico de la escuela. Leído desde Bolívar: la dirección planifica de manera situada.",
@@ -846,7 +846,7 @@ function Operacionalizacion({ s }) {
         {rotulo("Después del campo · reducción de datos", C.verde)}
         <R d={1.7} a="d-fade">
           <p style={{ fontFamily: SERIF, fontSize: 24, color: C.tinta }}>
-            <b style={{ color: C.naranja }}>3</b> categorías · <b style={{ color: C.naranja }}>10</b> subcategorías · <b style={{ color: C.naranja }}>2</b> matrices
+            <b style={{ color: C.naranja }}>3</b> categorías · <b style={{ color: C.naranja }}>9</b> subcategorías · <b style={{ color: C.naranja }}>2</b> matrices
           </p>
         </R>
       </div>
@@ -1479,8 +1479,66 @@ function Presentacion() {
   );
 }
 
+/* Versión para imprimir: /defensa?modo=imprimir
+   Muestra las 12 diapositivas una debajo de la otra, con las
+   animaciones ya terminadas. Ctrl+P → Guardar como PDF
+   (una diapositiva por hoja, 1600 × 900, sin márgenes). */
+const IMPRESION = `
+@page { size: 1600px 900px; margin: 0; }
+html, body { margin: 0 !important; padding: 0 !important; background: #555 !important; }
+.imp-hoja, .imp-hoja * {
+  animation-delay: 0s !important;
+  animation-duration: 0.001s !important;
+  animation-iteration-count: 1 !important;
+  transition: none !important;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+.imp-hoja { position: relative; width: 1600px; height: 900px; overflow: hidden; margin: 0 auto 24px; break-after: page; page-break-after: always; }
+.imp-hoja:last-child { break-after: auto; page-break-after: auto; }
+.imp-aviso { font-family: ${SANS}; color: #fff; text-align: center; padding: 16px; font-size: 18px; }
+@media print {
+  html, body { background: #fff !important; }
+  .imp-aviso { display: none; }
+  .imp-hoja { margin: 0; }
+}
+`;
+
+function Impresion() {
+  useEffect(() => {
+    cargarFuentes();
+    const t = document.title;
+    document.title = "Defensa_Tesis_Castellanos";
+    return () => {
+      document.title = t;
+    };
+  }, []);
+  const total = SLIDES.length;
+  return (
+    <div>
+      <style>{KEYFRAMES + IMPRESION}</style>
+      <p className="imp-aviso">Ctrl+P → Destino: «Guardar como PDF» · Márgenes: ninguno · Activar «Gráficos de fondo»</p>
+      {SLIDES.map((s, i) => {
+        const oscura = ["problema", "conclusion", "llegar"].includes(s.tipo);
+        return (
+          <div key={i} className="imp-hoja" style={{ background: C.papel }}>
+            <Diapositiva s={s} jugando={false} setJugando={() => {}} />
+            <div className="absolute flex items-center" style={{ left: 110, right: 110, bottom: 34, gap: 22, fontFamily: SANS, fontSize: 17, color: oscura ? "#ffffffaa" : C.suave }}>
+              <span style={{ fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase" }}>{s.seccion}</span>
+              <div style={{ flex: 1, height: 3, background: oscura ? "#ffffff22" : C.linea, borderRadius: 3, overflow: "hidden" }}>
+                <div style={{ width: `${((i + 1) / total) * 100}%`, height: "100%", background: C.naranja }} />
+              </div>
+              <span>{i + 1} / {total}</span>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 export default function Defensa() {
-  const presentador =
-    typeof window !== "undefined" && new URLSearchParams(window.location.search).get("modo") === "presentador";
-  return presentador ? <Presentador /> : <Presentacion />;
+  const modo = typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("modo") : null;
+  if (modo === "imprimir") return <Impresion />;
+  return modo === "presentador" ? <Presentador /> : <Presentacion />;
 }
