@@ -158,7 +158,7 @@ const SLIDES = [
         "DESPUÉS DEL CAMPO, reduje los datos en tres pasos: codifiqué cada fragmento según la categoría y quién lo dice; reduje los 4 bloques a 3 categorías, porque dificultades y oportunidades aparecían juntas; y ordené todo en dos matrices, que están en los anexos.",
         "Así quedaron 3 categorías alineadas con los objetivos y 9 subcategorías, algunas previstas y otras emergentes, como «Decisiones situadas» (Cisterna).",
         "[No abrir los enlaces durante la exposición: quedan como respaldo si el tribunal pregunta.]",
-        "[Si preguntan por Atlas.ti] Fue un apoyo para armar los instrumentos: le cargué el problema, los objetivos y el marco teórico y me propuso conceptos y preguntas. Yo las revisé, descarté y ajusté. Las decisiones fueron mías.",
+        "[Si preguntan por Atlas.ti] Fue un apoyo para armar los instrumentos: le cargué el problema, los objetivos y el marco teórico y me propuso conceptos y preguntas. Yo las revisé, descarté y ajusté. Las decisiones fueron mías. Después, en Atlas.ti hice una codificación inicial de las dos entrevistas (15 códigos, 20 citas). Luego codifiqué las siete fuentes por categoría y por quién lo dice (ROL-DIRE1, EST-DOCE4, DES-PEI…), que son los códigos de las matrices de los anexos. El botón «Proyecto en Atlas.ti» muestra todo junto, con el aspecto del programa: 7 documentos, 61 códigos y 93 citas.",
         "[Si preguntan por las categorías emergentes] Decisiones situadas no estaba prevista: surgió de los datos. Las cuatro fuentes coinciden: la directora busca proyectos sostenibles, la vicedirectora prioriza lo posible con los recursos reales, el 53 % de los docentes dice que los proyectos se eligen según los recursos y el Plan de Mejora parte del diagnóstico de la escuela. Leído desde Bolívar: la dirección planifica de manera situada.",
       ],
       teoria: [
@@ -167,7 +167,7 @@ const SLIDES = [
       ],
     },
     evidencia: [
-      { label: "Ejemplo · Decisiones situadas", to: "/reduccion" },
+      { label: "Proyecto en Atlas.ti", to: "/atlas" },
       { label: "Base · Entrevistas y encuestas", to: "/capitulo/7" },
       { label: "Base · Análisis documental", to: "/capitulo/8" },
     ],
@@ -183,6 +183,7 @@ const SLIDES = [
         "Primero, entre fuentes: para cada subcategoría comparé lo que dijo la directora, lo que dijo la vicedirectora, lo que respondieron los docentes en la encuesta y lo que registran los documentos.",
         "Segundo, marqué coincidencias y tensiones. Por ejemplo, directivas y docentes coinciden en que las decisiones sobre TIC son acuerdos institucionales, no imposiciones; y aparece una tensión entre la voluntad de la gestión y la escasez de recursos.",
         "Tercero, interpreté esas coincidencias y tensiones a la luz del marco teórico y de los antecedentes: relacioné algunos hallazgos con resultados de investigaciones previas (por ejemplo, Chachagua 2019 sobre las desigualdades de acceso en Salta). Esa lectura es la que presento en los hallazgos.",
+        "Un ejemplo, «Decisiones situadas»: la directora busca proyectos que se puedan sostener (ROL-DIRE1); la vicedirectora prioriza lo posible con los recursos reales (ROL-VICE3); el 53 % de los docentes dice que los proyectos se eligen según la viabilidad (ROL-DOCE2); y el Plan de Mejora parte del diagnóstico de la escuela. Las cuatro fuentes coinciden, y leídas desde Bolívar (2012) muestran una gestión que planifica de manera situada. Esta categoría no estaba prevista: surgió de los datos.",
         "Es triangulación de fuentes, metodológica (tres instrumentos) y teórica (Cisterna, 2005).",
       ],
       teoria: [
@@ -190,9 +191,7 @@ const SLIDES = [
       ],
     },
     evidencia: [
-      { label: "Rol de la gestión", to: "/categoria/2" },
-      { label: "Estrategias", to: "/categoria/3" },
-      { label: "Desafíos y oportunidades", to: "/categoria/4" },
+      { label: "Ejemplo · Decisiones situadas", to: "/reduccion" },
     ],
   },
   {
@@ -247,7 +246,7 @@ const SLIDES = [
       guion: [
         "Responde al objetivo específico 1: las estrategias.",
         "La transformación digital no depende solo de competencias individuales, sino de espacios institucionales de colaboración. Y no se mide por la cantidad de dispositivos: también es la libreta digital, la plataforma del Ministerio y la comunicación con las familias.",
-        "Límite: si depende de la voluntad personal, no se sostiene. Hace falta institucionalizar estas prácticas en el PEI.",
+        "Límite: cuando estas prácticas dependen de la voluntad personal de los docentes, su continuidad en el tiempo queda en riesgo.",
         "«Esto puede leerse a la luz de Hargreaves (2003): la mejora escolar depende de culturas de colaboración que rompan el aislamiento docente.»",
       ],
       teoria: [
@@ -301,7 +300,6 @@ const SLIDES = [
         "Objetivo específico 1: sus estrategias son acompañar de manera gradual, organizar los recursos compartidos y promover el trabajo entre pares.",
         "Objetivos específicos 2 y 3: frente a la escasez de equipos, la conectividad inestable y la falta de tiempo, la gestión prioriza lo viable y convierte esos obstáculos en oportunidades de colaboración.",
         "Esa capacidad de la gestión es una forma de resiliencia institucional: una fortaleza, pero que no debe naturalizar las desigualdades ni sustituir las responsabilidades del Estado.",
-        "Aportes para la gestión, que surgen del caso y no pretenden generalizarse: fortalecer el PEI como marco para las TIC, redes entre equipos de gestión, alianzas y políticas públicas de infraestructura y formación.",
         "Líneas futuras: la mirada de estudiantes y familias y la sostenibilidad en el tiempo.",
         "Benedetti (como en el informe): «cuando creíamos tener todas las respuestas, de pronto nos cambiaron todas las preguntas».",
       ],
@@ -1000,14 +998,6 @@ function Conclusion({ s }) {
           <p style={{ fontFamily: SERIF, fontSize: 28, lineHeight: 1.4, color: "#fff", marginTop: 28, maxWidth: 1240 }}>
             <b style={{ color: "#F3B27A", fontStyle: "italic" }}>Resiliencia institucional:</b> una fortaleza de la gestión, sin naturalizar las desigualdades que la hacen necesaria.
           </p>
-        </R>
-        <R d={1.5}>
-          <div className="flex items-center flex-wrap" style={{ gap: 12, marginTop: 22 }}>
-            <span style={{ fontFamily: SANS, fontSize: 16, fontWeight: 700, color: "#F3B27A", letterSpacing: "0.14em", textTransform: "uppercase", marginRight: 6 }}>Aportes para la gestión</span>
-            {["Fortalecer el PEI", "Redes entre escuelas", "Alianzas", "Políticas públicas"].map((t) => (
-              <span key={t} style={{ fontFamily: SANS, fontSize: 20, fontWeight: 600, color: "#fff", background: "rgba(12,16,30,.72)", border: "1.5px solid rgba(255,255,255,.35)", borderRadius: 999, padding: "7px 18px", textShadow: "none" }}>{t}</span>
-            ))}
-          </div>
         </R>
         <R d={1.8}>
           <div className="flex" style={{ gap: 40, marginTop: 30, borderTop: "1.5px solid rgba(255,255,255,.3)", paddingTop: 20 }}>

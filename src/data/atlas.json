@@ -1,0 +1,1226 @@
+{
+  "proyecto": "Gestion_Directiva_y_Promocion_Tic",
+  "creado": "Creado por Diego Castellanos en 24/10/2024",
+  "modificado": "Modificado por última vez el 11/12/2024",
+  "usuario": "Usuario actual Diego Castellanos",
+  "version": "Versión 26.3.0.36052",
+  "memos": 0,
+  "redes": 0,
+  "redes_lista": [],
+  "documentos": [
+    {
+      "id": "D1",
+      "nombre": "D 1: Entrevista_Directora",
+      "tipo": "docx",
+      "archivo": "/entrevistas/Entrevista_Semiestrucutrada_Directora.docx",
+      "to": "/base-datos/entrevistas",
+      "citas_categoria": 6,
+      "citas_inicial": 11
+    },
+    {
+      "id": "D2",
+      "nombre": "D 2: Entrevista_Vicedirectora",
+      "tipo": "docx",
+      "archivo": "/entrevistas/Entrevista_Semiestrucutrada_ViceDirectora.docx",
+      "to": "/base-datos/entrevistas",
+      "citas_categoria": 15,
+      "citas_inicial": 9
+    },
+    {
+      "id": "D3",
+      "nombre": "D 3: Encuesta_Docentes (n = 15)",
+      "tipo": "encuesta",
+      "to": "/base-datos/encuestas",
+      "citas_categoria": 12
+    },
+    {
+      "id": "D4",
+      "nombre": "D 4: PEI_2015",
+      "tipo": "registro",
+      "to": "/base-datos/documental",
+      "citas_categoria": 3
+    },
+    {
+      "id": "D5",
+      "nombre": "D 5: PCI_2025",
+      "tipo": "registro",
+      "imagenes": [
+        "/documentos/defensa/pci-01.jpg",
+        "/documentos/defensa/pci-02.jpg"
+      ],
+      "to": "/base-datos/documental",
+      "citas_categoria": 3
+    },
+    {
+      "id": "D6",
+      "nombre": "D 6: Actas_2025 (N.º 01 y 07)",
+      "tipo": "registro",
+      "imagenes": [
+        "/documentos/defensa/act-01.jpg",
+        "/documentos/defensa/act-02.jpg",
+        "/documentos/defensa/act-05.jpg"
+      ],
+      "to": "/base-datos/documental",
+      "citas_categoria": 33
+    },
+    {
+      "id": "D7",
+      "nombre": "D 7: Plan_de_Mejora_2025",
+      "tipo": "docx",
+      "archivo": "/documentos/plan-de-mejora/PLAN DE MEJORA.docx",
+      "to": "/plan-mejora",
+      "citas_categoria": 1
+    }
+  ],
+  "grupos": [
+    {
+      "id": "INI",
+      "nombre": "Codificación inicial (ATLAS.ti)",
+      "color": "#9AA0A6"
+    },
+    {
+      "id": "ROL",
+      "nombre": "ROL · Rol de la gestión directiva",
+      "color": "#C586C0"
+    },
+    {
+      "id": "EST",
+      "nombre": "EST · Estrategias de la gestión directiva",
+      "color": "#7BC86C"
+    },
+    {
+      "id": "DES",
+      "nombre": "DES · Desafíos y oportunidades",
+      "color": "#E8A33D"
+    }
+  ],
+  "codigos_iniciales": {
+    "citas": 20,
+    "codigos": [
+      {
+        "nombre": "ACC-FOR-TIC",
+        "fundamentacion": 2,
+        "densidad": 0
+      },
+      {
+        "nombre": "ACC-INF-TIC",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "ACC-PRY-TIC",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "DES-BRE-DIG",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "DES-CNX-INT",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "DES-FOR-LIM",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "DES-REC-LIM",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "EST-ALI-EST",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "EST-CAP-TIC",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "EST-GES-REC",
+        "fundamentacion": 2,
+        "densidad": 0
+      },
+      {
+        "nombre": "EST-PLA-TIC",
+        "fundamentacion": 4,
+        "densidad": 0
+      },
+      {
+        "nombre": "IMP-HAB-APR",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "IMP-INV-APR",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "IMP-MOT-APR",
+        "fundamentacion": 1,
+        "densidad": 0
+      },
+      {
+        "nombre": "ROL-COD-TIC",
+        "fundamentacion": 1,
+        "densidad": 0
+      }
+    ]
+  },
+  "codigos": [
+    {
+      "nombre": "ROL-DIRE1",
+      "grupo": "ROL",
+      "subcategorias": [
+        "Decisiones situadas"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-VICE1",
+      "grupo": "ROL",
+      "subcategorias": [
+        "Incorporación de las TIC"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-VICE2",
+      "grupo": "ROL",
+      "subcategorias": [
+        "Liderazgo pedagógico"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-VICE3",
+      "grupo": "ROL",
+      "subcategorias": [
+        "Decisiones situadas"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-VICE4",
+      "grupo": "ROL",
+      "subcategorias": [
+        "Promoción de las TIC como eje"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-DOCE1",
+      "grupo": "ROL",
+      "subcategorias": [
+        "Liderazgo pedagógico"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-DOCE2",
+      "grupo": "ROL",
+      "subcategorias": [
+        "Decisiones situadas"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-DOCE3",
+      "grupo": "ROL",
+      "subcategorias": [
+        "Promoción de las TIC como eje"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-PEI",
+      "grupo": "ROL",
+      "subcategorias": [],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-PCI",
+      "grupo": "ROL",
+      "subcategorias": [],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-ACT1",
+      "grupo": "ROL",
+      "subcategorias": [],
+      "fundamentacion": 6,
+      "densidad": 0
+    },
+    {
+      "nombre": "ROL-ACT7",
+      "grupo": "ROL",
+      "subcategorias": [],
+      "fundamentacion": 6,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DIRE1",
+      "grupo": "EST",
+      "subcategorias": [
+        "Construcción de una cultura institucional de acompañamiento y formación docente"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DIRE2",
+      "grupo": "EST",
+      "subcategorias": [
+        "Integración pedagógica en la promoción de las TIC"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-VICE1",
+      "grupo": "EST",
+      "subcategorias": [
+        "Construcción de una cultura institucional de acompañamiento y formación docente"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-VICE2",
+      "grupo": "EST",
+      "subcategorias": [
+        "Construcción de una cultura institucional de acompañamiento y formación docente"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-VICE3",
+      "grupo": "EST",
+      "subcategorias": [
+        "Construcción de una cultura institucional de acompañamiento y formación docente"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-VICE4",
+      "grupo": "EST",
+      "subcategorias": [
+        "Integración pedagógica en la promoción de las TIC"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-VICE5",
+      "grupo": "EST",
+      "subcategorias": [
+        "Integración pedagógica en la promoción de las TIC"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-VICE11",
+      "grupo": "EST",
+      "subcategorias": [
+        "Uso de las TIC hacia la gestión institucional"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DOCE1",
+      "grupo": "EST",
+      "subcategorias": [
+        "Construcción de una cultura institucional de acompañamiento y formación docente"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DOCE2",
+      "grupo": "EST",
+      "subcategorias": [
+        "Construcción de una cultura institucional de acompañamiento y formación docente"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DOCE3",
+      "grupo": "EST",
+      "subcategorias": [
+        "Construcción de una cultura institucional de acompañamiento y formación docente"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DOCE4",
+      "grupo": "EST",
+      "subcategorias": [
+        "Integración pedagógica en la promoción de las TIC"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DOCE5",
+      "grupo": "EST",
+      "subcategorias": [
+        "Integración pedagógica en la promoción de las TIC"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DOCE6",
+      "grupo": "EST",
+      "subcategorias": [
+        "Uso de las TIC hacia la gestión institucional"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-DOCE7",
+      "grupo": "EST",
+      "subcategorias": [
+        "Uso de las TIC hacia la gestión institucional"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-PEI",
+      "grupo": "EST",
+      "subcategorias": [],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-PCI",
+      "grupo": "EST",
+      "subcategorias": [],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-ACT1",
+      "grupo": "EST",
+      "subcategorias": [],
+      "fundamentacion": 3,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-ACT7",
+      "grupo": "EST",
+      "subcategorias": [],
+      "fundamentacion": 6,
+      "densidad": 0
+    },
+    {
+      "nombre": "EST-PDM",
+      "grupo": "EST",
+      "subcategorias": [],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-DIRE1",
+      "grupo": "DES",
+      "subcategorias": [
+        "Falta de recursos tecnológicos"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-DIRE2",
+      "grupo": "DES",
+      "subcategorias": [
+        "Falta de recursos tecnológicos"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-DIRE3",
+      "grupo": "DES",
+      "subcategorias": [
+        "Oportunidades de innovación"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-VICE1",
+      "grupo": "DES",
+      "subcategorias": [
+        "Falta de recursos tecnológicos"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-VICE2",
+      "grupo": "DES",
+      "subcategorias": [
+        "Falta de recursos tecnológicos"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-VICE3",
+      "grupo": "DES",
+      "subcategorias": [
+        "Falta de recursos tecnológicos"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-VICE4",
+      "grupo": "DES",
+      "subcategorias": [
+        "Falta de recursos tecnológicos"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-VICE5",
+      "grupo": "DES",
+      "subcategorias": [
+        "Oportunidades de innovación"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-DOCE1",
+      "grupo": "DES",
+      "subcategorias": [
+        "Falta de recursos tecnológicos"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-DOCE2",
+      "grupo": "DES",
+      "subcategorias": [
+        "Oportunidades de innovación"
+      ],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-PEI",
+      "grupo": "DES",
+      "subcategorias": [],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-PCI",
+      "grupo": "DES",
+      "subcategorias": [],
+      "fundamentacion": 1,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-ACT1",
+      "grupo": "DES",
+      "subcategorias": [],
+      "fundamentacion": 6,
+      "densidad": 0
+    },
+    {
+      "nombre": "DES-ACT7",
+      "grupo": "DES",
+      "subcategorias": [],
+      "fundamentacion": 6,
+      "densidad": 0
+    }
+  ],
+  "citas": [
+    {
+      "codigos": [
+        "ROL-VICE1"
+      ],
+      "documento": "D2",
+      "texto": "Lo primero que tenemos en cuenta siempre es el contexto social… no podemos planificar el uso de recursos digitales pensando que todos los chicos o las familias van a tener acceso.",
+      "fuente": "Entrevista vicedirectora, párr. 6",
+      "id": "2:1"
+    },
+    {
+      "codigos": [
+        "ROL-VICE2"
+      ],
+      "documento": "D2",
+      "texto": "La escuela cumple una función social importante; cuando hay que tomar decisiones e incorporar recursos tecnológicos, siempre pensamos en la realidad de las familias y los estudiantes; estamos atravesados por el contexto, y eso marca cómo acompañamos a los docentes.",
+      "fuente": "Entrevista a vicedirectora, párr. 8",
+      "id": "2:2"
+    },
+    {
+      "codigos": [
+        "ROL-DOCE1"
+      ],
+      "documento": "D3",
+      "texto": "El 40 % de los encuestados indicó que la gestión a veces tiene en cuenta el contexto escolar al tomar decisiones sobre TIC, mientras que un 33,3 % señaló que esto ocurre casi siempre.",
+      "fuente": "Encuesta a docentes, ítem 3",
+      "id": "3:1"
+    },
+    {
+      "codigos": [
+        "ROL-DIRE1"
+      ],
+      "documento": "D1",
+      "texto": "Tratamos siempre de que los proyectos sean posibles de sostener en el tiempo, que no dependan de factores externos o recursos que no podamos garantizar; buscamos que puedan mantenerse con lo que tenemos en la escuela y con el compromiso del equipo docente.",
+      "fuente": "Entrevista a directora, párr. 9",
+      "id": "1:1"
+    },
+    {
+      "codigos": [
+        "ROL-VICE3"
+      ],
+      "documento": "D2",
+      "texto": "Priorizamos siempre lo que podemos hacer con los recursos reales de la escuela. Si un proyecto requiere demasiada conectividad o dispositivos que no tenemos, buscamos adaptarlo para que funcione con lo disponible, garantizando que todos puedan participar y aprovecharlo.",
+      "fuente": "Entrevista a vicedirectora, párr. 12",
+      "id": "2:3"
+    },
+    {
+      "codigos": [
+        "ROL-DOCE2"
+      ],
+      "documento": "D3",
+      "texto": "El 53 % de los docentes considera que los proyectos con TIC se eligen según la viabilidad y los recursos disponibles.",
+      "fuente": "Encuesta a docentes, ítem 6",
+      "id": "3:2"
+    },
+    {
+      "codigos": [
+        "ROL-VICE4"
+      ],
+      "documento": "D2",
+      "texto": "Este criterio de selección situada se refleja en las decisiones del equipo de conducción al descartar proyectos que exijan alta conectividad, priorizando en su lugar el trabajo con recursos ya disponibles en la escuela.",
+      "fuente": "entrevista a vicedirectora, párr.16",
+      "id": "2:4"
+    },
+    {
+      "codigos": [
+        "ROL-DOCE3"
+      ],
+      "documento": "D3",
+      "texto": "El 65.0 % del cuerpo docente manifiesta la necesidad de contar con mayores espacios de formación y acompañamiento para integrar las TIC a los procesos de enseñanza.",
+      "fuente": "Encuesta a docentes, ítem 15",
+      "id": "3:3"
+    },
+    {
+      "codigos": [
+        "EST-DIRE1"
+      ],
+      "documento": "D1",
+      "texto": "Trabajamos con el área de Ciencias Naturales en un proyecto de reciclado en el que los alumnos investigaron sobre el cuidado ambiental, elaboraron afiches digitales y grabaron videos utilizando los celulares de sus familias, promoviendo la creatividad, la conciencia ecológica y el trabajo colaborativo.",
+      "fuente": "Entrevista a directora, párr. 26",
+      "id": "1:2"
+    },
+    {
+      "codigos": [
+        "EST-VICE1"
+      ],
+      "documento": "D2",
+      "texto": "A veces organizamos talleres internos donde los propios docentes que tienen mayor manejo de las herramientas digitales comparten sus conocimientos con quienes recién comienzan, generando espacios de colaboración, aprendizaje colectivo y fortalecimiento del trabajo en equipo dentro de la escuela.",
+      "fuente": "Entrevista a vicedirectora, párr. 24",
+      "id": "2:5"
+    },
+    {
+      "codigos": [
+        "EST-VICE2"
+      ],
+      "documento": "D2",
+      "texto": "Esta forma de trabajo al referirse a una experiencia desarrollada en el primer ciclo, en la cual se pone en valor la producción de los estudiantes como eje del proceso de enseñanza y aprendizaje, y se resignifican los recursos tecnológicos disponibles dentro de la escuela a partir de usos pedagógicos contextualizados.",
+      "fuente": "Entrevista a vicedirectora, párr. 28",
+      "id": "2:6"
+    },
+    {
+      "codigos": [
+        "EST-VICE3"
+      ],
+      "documento": "D2",
+      "texto": "Los docentes de primer ciclo elaboraron una presentación en PowerPoint utilizando los dibujos realizados por los propios estudiantes; aprovecharon los recursos disponibles en la escuela y demostraron gran creatividad, transformando materiales sencillos en una experiencia significativa que integró arte, tecnología y expresión infantil.",
+      "fuente": "Entrevista a vicedirectora, párr. 32",
+      "id": "2:7"
+    },
+    {
+      "codigos": [
+        "EST-DOCE1"
+      ],
+      "documento": "D3",
+      "texto": "Al respecto, los resultados de las encuestas muestran que el personal valora estas jornadas como espacios significativos para la formación continua.",
+      "fuente": "Encuesta a docentes, ítem 11",
+      "id": "3:4"
+    },
+    {
+      "codigos": [
+        "EST-DOCE2"
+      ],
+      "documento": "D3",
+      "texto": "El 73 % valora las jornadas institucionales como espacios significativos de intercambio y formación.",
+      "fuente": "Encuesta a docentes, ítem 13",
+      "id": "3:5"
+    },
+    {
+      "codigos": [
+        "EST-DOCE3"
+      ],
+      "documento": "D3",
+      "texto": "El 66,7 % manifestó que las TIC facilitaron la motivación y el trabajo en grupo”.",
+      "fuente": "Encuesta a docentes, ítem 15",
+      "id": "3:6"
+    },
+    {
+      "codigos": [
+        "EST-DIRE2"
+      ],
+      "documento": "D1",
+      "texto": "Siempre partimos de los saberes previos de cada docente; no imponemos el uso de las tecnologías, sino que invitamos a explorarlas de manera gradual, acompañando con paciencia, brindando ejemplos concretos y generando confianza para que cada uno avance a su ritmo.",
+      "fuente": "Entrevista a Directora, párr. 28",
+      "id": "1:3"
+    },
+    {
+      "codigos": [
+        "EST-VICE4"
+      ],
+      "documento": "D2",
+      "texto": "Usamos el proyector para mostrar videos, presentaciones y otros materiales digitales que complementan las explicaciones, favorecen la comprensión de los contenidos y captan la atención de los estudiantes, convirtiéndose en un recurso valioso para dinamizar y enriquecer las clases cotidianas.",
+      "fuente": "Entrevista a vicedirectora, párr. 32",
+      "id": "2:8"
+    },
+    {
+      "codigos": [
+        "EST-VICE5"
+      ],
+      "documento": "D2",
+      "texto": "Tratamos de compartir entre colegas los aprendizajes obtenidos en las distintas capacitaciones, de modo que cada uno pueda incorporar nuevas herramientas, estrategias o enfoques en su práctica docente, fortaleciendo el trabajo colaborativo y promoviendo una actualización continua en el uso de las TIC dentro de la escuela.",
+      "fuente": "Entrevista a vicedirectora, párr. 36",
+      "id": "2:9"
+    },
+    {
+      "codigos": [
+        "EST-DOCE4"
+      ],
+      "documento": "D3",
+      "texto": "El 66,7 % de los docentes considera que el uso de las TIC favorece la motivación y el trabajo colaborativo en el aula.",
+      "fuente": "Encuesta a docentes, 2025, ítem 18",
+      "id": "3:7"
+    },
+    {
+      "codigos": [
+        "EST-DOCE5"
+      ],
+      "documento": "D3",
+      "texto": "El 73 % de los docentes valoró las jornadas institucionales como instancias de intercambio, mientras que un 60 % manifestó la necesidad de mayor acompañamiento práctico.",
+      "fuente": "Encuesta a docentes, ítem 21",
+      "id": "3:8"
+    },
+    {
+      "codigos": [
+        "EST-VICE11"
+      ],
+      "documento": "D2",
+      "texto": "También consideramos como TIC todo lo relacionado con lo tecnológico manual o de construcción, ya que entendemos la tecnología en un sentido amplio, que incluye la creatividad, la resolución de problemas y el uso de herramientas concretas para desarrollar aprendizajes significativos en el aula.",
+      "fuente": "Entrevista a vicedirectora, párr. 58",
+      "id": "2:10"
+    },
+    {
+      "codigos": [
+        "EST-DOCE6"
+      ],
+      "documento": "D3",
+      "texto": "Los resultados de la encuesta docente validan esta premisa, al indicar que el 70 % del personal reconoce que el equipo directivo gestiona activamente proyectos para adquirir tecnología.",
+      "fuente": "Encuesta a docentes, ítem 24",
+      "id": "3:9"
+    },
+    {
+      "codigos": [
+        "EST-DOCE7"
+      ],
+      "documento": "D3",
+      "texto": "Sin embargo, la consolidación de estas estrategias enfrenta desafíos estructurales: el 65 % de los docentes manifiesta la necesidad de mayor capacitación.",
+      "fuente": "Encuesta a docentes, ítem 27",
+      "id": "3:10"
+    },
+    {
+      "codigos": [
+        "DES-DIRE1"
+      ],
+      "documento": "D1",
+      "texto": "No siempre tenemos los recursos necesarios para mantener los equipos en funcionamiento; a veces hay computadoras que quedan sin uso porque no tenemos personal técnico que las repare, y eso nos preocupa porque limita las actividades que los docentes pueden planificar con los alumnos.",
+      "fuente": "Entrevista a la Directora, párr. 42",
+      "id": "1:4"
+    },
+    {
+      "codigos": [
+        "DES-DIRE2"
+      ],
+      "documento": "D1",
+      "texto": "La mayoría de los docentes tiene disposición, interés y ganas de aprender, pero no todos cuentan con las mismas oportunidades de capacitación; algunos pudieron participar en cursos o programas específicos, mientras que otros no tuvieron acceso por cuestiones de tiempo o disponibilidad.",
+      "fuente": "Entrevista a directora, párr. 46",
+      "id": "1:5"
+    },
+    {
+      "codigos": [
+        "DES-VICE1"
+      ],
+      "documento": "D2",
+      "texto": "Internet tenemos, pero a veces funciona y a veces no.",
+      "fuente": "Entrevista a la vicedirectora, párr. 61",
+      "id": "2:11"
+    },
+    {
+      "codigos": [
+        "DES-VICE2"
+      ],
+      "documento": "D2",
+      "texto": "La conectividad es inestable y muchas veces eso frena actividades planificadas con los alumnos; a veces tenemos que cambiar sobre la marcha lo que habíamos preparado o adaptar la clase para continuar sin depender de internet, lo cual genera frustración.",
+      "fuente": "Entrevista a la vicedirectora, párr. 63",
+      "id": "2:12"
+    },
+    {
+      "codigos": [
+        "DES-VICE3"
+      ],
+      "documento": "D2",
+      "texto": "Hay docentes que todavía sienten miedo de equivocarse frente a los alumnos cuando usan la computadora; les preocupa no saber resolver un problema técnico en el momento o quedar expuestos frente al grupo, y eso les genera inseguridad para incorporar las TIC.",
+      "fuente": "Entrevista a la vicedirectora, párr. 69",
+      "id": "2:13"
+    },
+    {
+      "codigos": [
+        "DES-VICE4"
+      ],
+      "documento": "D2",
+      "texto": "Sabemos que cuesta, pero creemos que vale la pena insistir; los chicos lo disfrutan y aprenden de otra manera. Cada experiencia con las TIC despierta su curiosidad, los motiva a participar y permite que el aprendizaje sea más significativo, creativo y colaborativo.",
+      "fuente": "Entrevista a la vicedirectora, párr. 74",
+      "id": "2:14"
+    },
+    {
+      "codigos": [
+        "DES-DOCE1"
+      ],
+      "documento": "D3",
+      "texto": "El 65 % manifestó necesitar más formación práctica en el uso pedagógico de las TIC.",
+      "fuente": "Encuesta a docentes, ítem 17",
+      "id": "3:11"
+    },
+    {
+      "codigos": [
+        "DES-DIRE3"
+      ],
+      "documento": "D1",
+      "texto": "El uso de fondos de la cooperadora escolar y del fondo escolar nos permitió, por ejemplo, comprar equipamiento básico como un proyector que hoy utilizamos de manera compartida entre los docentes; no es mucho, pero tratamos de organizarnos para que todos puedan acceder y aprovecharlo en sus clases.",
+      "fuente": "Entrevista a directora, párr. 50",
+      "id": "1:6"
+    },
+    {
+      "codigos": [
+        "DES-VICE5"
+      ],
+      "documento": "D2",
+      "texto": "No se trata solo de tener computadoras, sino de pensar cómo las usamos para enseñar mejor. La tecnología debe integrarse con sentido pedagógico, orientando su uso hacia la construcción de conocimiento, la participación activa y el desarrollo de competencias críticas y reflexivas en los estudiantes.",
+      "fuente": "Entrevista a la vicedirectora, párr. 78",
+      "id": "2:15"
+    },
+    {
+      "codigos": [
+        "DES-DOCE2"
+      ],
+      "documento": "D3",
+      "texto": "el 78 % de los docentes encuestados considera que la gestión directiva impulsa acciones concretas para promover el uso de TIC.",
+      "fuente": "Encuesta a docentes, ítem 24",
+      "id": "3:12"
+    },
+    {
+      "codigos": [
+        "ROL-PEI"
+      ],
+      "documento": "D4",
+      "texto": "Orienta su accionar hacia una educación inclusiva y participativa, promoviendo vínculos solidarios entre escuela, familia y comunidad; la visión institucional plantea como misión formar sujetos críticos, autónomos y comprometidos con su entorno, enfatizando la comunicación y el acompañamiento de trayectorias escolares desde una perspectiva socioeducativa.",
+      "fuente": "PEI - Proyecto Educativo Institucional (2015) — Misión y Visión Institucional",
+      "id": "4:1"
+    },
+    {
+      "codigos": [
+        "EST-PEI"
+      ],
+      "documento": "D4",
+      "texto": "Promoción del uso de recursos digitales para fortalecer la comunicación institucional y el aprendizaje. concibe la educación desde una perspectiva participativa, promoviendo la intervención de los distintos actores institucionales.",
+      "fuente": "PEI - Proyecto Educativo Institucional (2015) — Misión y Visión Institucional",
+      "id": "4:2"
+    },
+    {
+      "codigos": [
+        "DES-PEI"
+      ],
+      "documento": "D4",
+      "texto": "Potenciar el aprendizaje mediante el uso responsable y creativo de las tecnologías. La necesidad de fortalecer la infraestructura tecnológica y ampliar la conectividad para garantizar igualdad de oportunidades.",
+      "fuente": "PEI - Proyecto Educativo Institucional (2015) — Misión y Visión Institucional",
+      "id": "4:3"
+    },
+    {
+      "codigos": [
+        "ROL-PCI"
+      ],
+      "documento": "D5",
+      "texto": "La gestión impulsa espacios de diálogo, jornadas y acompañamiento docente. Articular proyectos interdisciplinarios y fomentar la inclusión digital.",
+      "fuente": "Proyecto Curricular Institucional (2025) — 1.º a 7.º · Educación Tecnológica · Tecnología y vida cotidiana",
+      "id": "5:1"
+    },
+    {
+      "codigos": [
+        "EST-PCI"
+      ],
+      "documento": "D5",
+      "texto": "Uso de TIC para la producción visual (afiches digitales, videos).",
+      "fuente": "Proyecto Curricular Institucional (2025) — 1.º a 7.º · Educación Tecnológica · Tecnología y vida cotidiana",
+      "id": "5:2"
+    },
+    {
+      "codigos": [
+        "DES-PCI"
+      ],
+      "documento": "D5",
+      "texto": "Formación docente continua en ESI. Y la Oportunidad: transversalizar la ESI con apoyo de TIC.",
+      "fuente": "Proyecto Curricular Institucional (2025) — 1.º a 7.º · Educación Tecnológica · Tecnología y vida cotidiana",
+      "id": "5:3"
+    },
+    {
+      "codigos": [
+        "EST-PDM"
+      ],
+      "documento": "D7",
+      "texto": "Fortalecer las propuestas didácticas docentes y responder a las demandas de los estudiantes mediante estrategias innovadoras.",
+      "fuente": "Plan de Mejora Institucional (2025) — Rutas hacia una nueva escuela.",
+      "id": "7:1"
+    },
+    {
+      "codigos": [
+        "ROL-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Promoción del uso pedagógico de TIC, capacitación docente y mantenimiento de equipos.",
+      "fuente": "Acta N° 01/2025 — 7° “B” · Ciencias Sociales · La moda y los estereotipos en la época colonial",
+      "id": "6:1"
+    },
+    {
+      "codigos": [
+        "EST-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Proyectos colaborativos digitales, uso de simulaciones, diseño de productos.",
+      "fuente": "Acta N° 01/2025 — 7° “B” · Ciencias Sociales · La moda y los estereotipos en la época colonial",
+      "id": "6:2"
+    },
+    {
+      "codigos": [
+        "DES-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Sostenimiento de recursos tecnológicos; oportunidad de aprendizaje colaborativo e innovador.",
+      "fuente": "Acta N° 01/2025 — 7° “B” · Ciencias Sociales · La moda y los estereotipos en la época colonial",
+      "id": "6:3"
+    },
+    {
+      "codigos": [
+        "ROL-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Supervisión del proceso de enseñanza; valoración positiva del clima.",
+      "fuente": "Acta N° 01/2025 — 3° “A” · Cs. Naturales · El cuerpo humano – partes externas",
+      "id": "6:4"
+    },
+    {
+      "codigos": [
+        "DES-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Integrar TIC en la práctica científica.",
+      "fuente": "Acta N° 01/2025 — 3° “A” · Cs. Naturales · El cuerpo humano – partes externas",
+      "id": "6:5"
+    },
+    {
+      "codigos": [
+        "ROL-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Intervención directiva: sugerencias para guiar comprensión lectora.",
+      "fuente": "Acta N° 01/2025 — 6° “B” · Cs. Sociales · La lectura y comprensión de textos históricos",
+      "id": "6:6"
+    },
+    {
+      "codigos": [
+        "DES-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Incorporar recursos digitales para enriquecer el debate.",
+      "fuente": "Acta N° 01/2025 — 6° “B” · Cs. Sociales · La lectura y comprensión de textos históricos",
+      "id": "6:7"
+    },
+    {
+      "codigos": [
+        "ROL-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Observación de clima y respeto; acompañamiento docente.",
+      "fuente": "Acta N° 01/2025 — 2° “C” · Ed. Física · Actividad física en SUM; participación activa.",
+      "id": "6:8"
+    },
+    {
+      "codigos": [
+        "DES-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Uso de TIC para registro o análisis de movimientos.",
+      "fuente": "Acta N° 01/2025 — 2° “C” · Ed. Física · Actividad física en SUM; participación activa.",
+      "id": "6:9"
+    },
+    {
+      "codigos": [
+        "ROL-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Acompañamiento y felicitación a la docente.",
+      "fuente": "Acta N° 01/2025 — 3° “A” · Ed. Tecnológica · Solucionando problemas",
+      "id": "6:10"
+    },
+    {
+      "codigos": [
+        "EST-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Trabajo en contexto tecnológico (energía, materiales).",
+      "fuente": "Acta N° 01/2025 — 3° “A” · Ed. Tecnológica · Solucionando problemas",
+      "id": "6:11"
+    },
+    {
+      "codigos": [
+        "DES-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Fortalecer uso de dispositivos o simulaciones digitales.",
+      "fuente": "Acta N° 01/2025 — 3° “A” · Ed. Tecnológica · Solucionando problemas",
+      "id": "6:12"
+    },
+    {
+      "codigos": [
+        "ROL-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Seguimiento y retroalimentación positiva.",
+      "fuente": "Acta N° 01/2025 — 4° “A” · Folklore · La chacarera",
+      "id": "6:13"
+    },
+    {
+      "codigos": [
+        "EST-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Integración de TIC a través de recursos musicales.",
+      "fuente": "Acta N° 01/2025 — 4° “A” · Folklore · La chacarera",
+      "id": "6:14"
+    },
+    {
+      "codigos": [
+        "DES-ACT1"
+      ],
+      "documento": "D6",
+      "texto": "Ampliar el uso de TIC a registros audiovisuales.",
+      "fuente": "Acta N° 01/2025 — 4° “A” · Folklore · La chacarera",
+      "id": "6:15"
+    },
+    {
+      "codigos": [
+        "ROL-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "La dirección facilitó materiales y promovió la socialización de producciones en redes escolares.",
+      "fuente": "Acta N° 07/2025 — 1.º \"B\" · Ciencias Sociales · Mi escuela y su historia",
+      "id": "6:16"
+    },
+    {
+      "codigos": [
+        "EST-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Uso de imágenes digitalizadas para reconstruir la historia.",
+      "fuente": "Acta N° 07/2025 — 1.º \"B\" · Ciencias Sociales · Mi escuela y su historia",
+      "id": "6:17"
+    },
+    {
+      "codigos": [
+        "DES-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Dificultad en el acceso a material digitalizado; alto interés del alumnado.",
+      "fuente": "Acta N° 07/2025 — 1.º \"B\" · Ciencias Sociales · Mi escuela y su historia",
+      "id": "6:18"
+    },
+    {
+      "codigos": [
+        "ROL-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Coordinación del intercambio y autorización de envío.",
+      "fuente": "Acta N° 07/2025 — 2.º \"A\" · Prácticas del Lenguaje · La carta",
+      "id": "6:19"
+    },
+    {
+      "codigos": [
+        "EST-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Introducción al formato digital de correspondencia.",
+      "fuente": "Acta N° 07/2025 — 2.º \"A\" · Prácticas del Lenguaje · La carta",
+      "id": "6:20"
+    },
+    {
+      "codigos": [
+        "DES-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Problemas técnicos en la impresión; fortalecimiento del vínculo comunicativo.",
+      "fuente": "Acta N° 07/2025 — 2.º \"A\" · Prácticas del Lenguaje · La carta",
+      "id": "6:21"
+    },
+    {
+      "codigos": [
+        "ROL-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Apoyo logístico y acompañamiento pedagógico.",
+      "fuente": "Acta N° 07/2025 — 3.º \"C\" · Ciencias Naturales · Los estados del agua / Las fracciones en la vida cotidiana",
+      "id": "6:22"
+    },
+    {
+      "codigos": [
+        "EST-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Búsqueda de videos y recursos visuales en línea. (Acta N°7/2025) Simulación de fracciones en programas educativos.",
+      "fuente": "Acta N° 07/2025 — 3.º \"C\" · Ciencias Naturales · Los estados del agua / Las fracciones en la vida cotidiana",
+      "id": "6:23"
+    },
+    {
+      "codigos": [
+        "DES-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Limitaciones de conectividad; motivación en la experimentación. Acta N°7/2025) Dificultades en el uso autónomo de los recursos digitales.",
+      "fuente": "Acta N° 07/2025 — 3.º \"C\" · Ciencias Naturales · Los estados del agua / Las fracciones en la vida cotidiana",
+      "id": "6:24"
+    },
+    {
+      "codigos": [
+        "ROL-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Orientación en la selección de software educativo.",
+      "fuente": "Acta N° 07/2025 — 5.º \"C\" · Ciencias Sociales · Las provincias argentinas",
+      "id": "6:25"
+    },
+    {
+      "codigos": [
+        "EST-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Integración del trabajo colaborativo digital.",
+      "fuente": "Acta N° 07/2025 — 5.º \"C\" · Ciencias Sociales · Las provincias argentinas",
+      "id": "6:26"
+    },
+    {
+      "codigos": [
+        "DES-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Desafío en la gestión del tiempo para exponer.",
+      "fuente": "Acta N° 07/2025 — 5.º \"C\" · Ciencias Sociales · Las provincias argentinas",
+      "id": "6:27"
+    },
+    {
+      "codigos": [
+        "ROL-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Facilitación de materiales y gestión de permisos.",
+      "fuente": "Acta N° 07/2025 — 6.º \"C\" · Educación Artística · Mural identitario",
+      "id": "6:28"
+    },
+    {
+      "codigos": [
+        "EST-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Documentación visual del proceso.",
+      "fuente": "Acta N° 07/2025 — 6.º \"C\" · Educación Artística · Mural identitario",
+      "id": "6:29"
+    },
+    {
+      "codigos": [
+        "DES-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Falta de recursos técnicos; alta participación comunitaria.",
+      "fuente": "Acta N° 07/2025 — 6.º \"C\" · Educación Artística · Mural identitario",
+      "id": "6:30"
+    },
+    {
+      "codigos": [
+        "ROL-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Acompañamiento y gestión de articulación con organismos externos.",
+      "fuente": "Acta N° 07/2025 — 7.º \"B\" · Ciencias Naturales · Cuidado del ambiente",
+      "id": "6:31"
+    },
+    {
+      "codigos": [
+        "EST-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Registro de datos y fotografías digitales.",
+      "fuente": "Acta N° 07/2025 — 7.º \"B\" · Ciencias Naturales · Cuidado del ambiente",
+      "id": "6:32"
+    },
+    {
+      "codigos": [
+        "DES-ACT7"
+      ],
+      "documento": "D6",
+      "texto": "Problemas de conectividad; fortalecimiento de la conciencia ambiental.",
+      "fuente": "Acta N° 07/2025 — 7.º \"B\" · Ciencias Naturales · Cuidado del ambiente",
+      "id": "6:33"
+    }
+  ]
+}

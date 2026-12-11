@@ -15,6 +15,7 @@ import Cierre from "./pages/Cierre";
 import Defensa from "./pages/Defensa";
 import Instrumentos from "./pages/Instrumentos";
 import Reduccion from "./pages/Reduccion";
+import AtlasTi from "./pages/AtlasTi";
 import { Analytics } from "@vercel/analytics/react"; // ⬅️ Tu importación está perfecta aquí
 
 // Componente auxiliar para subir al inicio al cambiar de página
@@ -96,6 +97,7 @@ export default function App() {
         <Route path="/defensa" element={<Defensa />} />
         <Route path="/instrumentos/:tipo?" element={<Instrumentos />} />
         <Route path="/reduccion" element={<Reduccion />} />
+        <Route path="/atlas" element={<AtlasTi />} />
       </Routes>
 
       <Analytics /> {/* ⬅️ Colocado aquí rastreará con éxito todas tus rutas */}
